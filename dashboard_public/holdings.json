@@ -1,0 +1,47 @@
+[
+ {
+  "ticker": "AAPL",
+  "shares": 5.0,
+  "avg_price": 180.0,
+  "currency": "USD",
+  "subaccount": "PLN",
+  "tech": true,
+  "quality": ""
+ },
+ {
+  "ticker": "MSFT",
+  "shares": 3.0,
+  "avg_price": 380.0,
+  "currency": "USD",
+  "subaccount": "USD",
+  "tech": true,
+  "quality": ""
+ },
+ {
+  "ticker": "NVDA",
+  "shares": 10.0,
+  "avg_price": 120.0,
+  "currency": "USD",
+  "subaccount": "IKE",
+  "tech": true,
+  "quality": "GROWTH"
+ },
+ {
+  "ticker": "VWCE.DE",
+  "shares": 20.0,
+  "avg_price": 105.0,
+  "currency": "EUR",
+  "subaccount": "PLN",
+  "tech": false,
+  "quality": "CORE"
+ },
+ {
+  "ticker": "PKO",
+  "shares": 100.0,
+  "avg_price": 45.0,
+  "currency": "PLN",
+  "subaccount": "PLN",
+  "tech": false,
+  "quality": "DIVIDEND"
+ }
+]

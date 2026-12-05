@@ -1,0 +1,43 @@
+{
+ "timestamp": "2026-12-05T06:00:00.000000",
+ "cash": 2500.0,
+ "loan": 30000.0,
+ "usd_pln": 4.05,
+ "eur_pln": 4.4,
+ "usd_pln_net": 4.08,
+ "eur_pln_net": 4.4,
+ "accounts": {
+  "usd": 400.0,
+  "eur": 60.0,
+  "pln": 3000.0,
+  "ike": 130.0,
+  "trade_republic": 5000.0,
+  "trade_republic_net": 5050.0
+ },
+ "free_usd": 20.0,
+ "free_eur": 10.0,
+ "free_pln": 500.0,
+ "free_ike": 30.0,
+ "xtb_total_pln": 42000.0,
+ "xtb_total_pln_net": 42500.0,
+ "xtb_model_pln": 42000.0,
+ "xtb_model_pln_net": 42500.0,
+ "xtb_equity_pln": 42000.0,
+ "xtb_equity_source": "demo",
+ "xtb_equity_at": "2026-12-05T06:00:00",
+ "xtb_fx_capture": 4.05,
+ "xtb_fx_capture_at": "2026-12-05T06:00:00",
+ "total_net_worth": 100000.0,
+ "total_net_worth_net": 98000.0,
+ "stocks": [
+  {
+   "ticker": "AAPL",
+   "shares": 5.0,
+   "price": 220.0,
+   "value_pln": 4455.0
+  }
+ ],
+ "concentration": {
+  "top1": 0.2
+ }
+}

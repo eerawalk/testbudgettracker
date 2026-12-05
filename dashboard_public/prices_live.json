@@ -1,0 +1,16 @@
+{
+ "last_updated": 1764900000000,
+ "usdpln": 4.05,
+ "eurpln": 4.4,
+ "investment_pln": 45000.0,
+ "cost_basis_pln": 38000.0,
+ "total_usd_native": 1500.0,
+ "prices": {
+  "AAPL": 220.0,
+  "MSFT": 440.0,
+  "NVDA": 180.0,
+  "VWCE.DE": 112.0,
+  "PKO": 48.0
+ },
+ "positions": []
+}

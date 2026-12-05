@@ -1,0 +1,5974 @@
+{
+  "as_of": "2026-12-05T11:11:59Z",
+  "unrealized": {
+    "total": 11934.36,
+    "by_ticker": {
+      "AAPL": 3401.08,
+      "MSFT": 861.19,
+      "NVDA": 771.38,
+      "PKO": 1230.27,
+      "VWCE.DE": 5670.44
+    },
+    "by_subaccount": {
+      "IKE": 771.38,
+      "PLN": 10301.79,
+      "USD": 861.19
+    },
+    "positions": [
+      {
+        "ticker": "AAPL",
+        "subaccount": "PLN",
+        "shares": 5.0,
+        "avg_price": 180.0,
+        "current_price": 345.87,
+        "currency": "USD",
+        "tech": true,
+        "market_value_pln": 7091.89,
+        "cost_basis_pln": 3690.81,
+        "unrealized_pln": 3401.08,
+        "unrealized_pct": 92.15,
+        "cost_source": "avg_price_x_fx",
+        "sell_fee_pln": 35.46
+      },
+      {
+        "ticker": "MSFT",
+        "subaccount": "USD",
+        "shares": 3.0,
+        "avg_price": 380.0,
+        "current_price": 450.0,
+        "currency": "USD",
+        "tech": true,
+        "market_value_pln": 5536.22,
+        "cost_basis_pln": 4675.03,
+        "unrealized_pln": 861.19,
+        "unrealized_pct": 18.42,
+        "cost_source": "avg_price_x_fx",
+        "sell_fee_pln": 27.68
+      },
+      {
+        "ticker": "NVDA",
+        "subaccount": "IKE",
+        "shares": 10.0,
+        "avg_price": 120.0,
+        "current_price": 138.81,
+        "currency": "USD",
+        "tech": true,
+        "market_value_pln": 5692.46,
+        "cost_basis_pln": 4921.08,
+        "unrealized_pln": 771.38,
+        "unrealized_pct": 15.67,
+        "cost_source": "avg_price_x_fx",
+        "sell_fee_pln": 28.46
+      },
+      {
+        "ticker": "VWCE.DE",
+        "subaccount": "PLN",
+        "shares": 20.0,
+        "avg_price": 105.0,
+        "current_price": 168.96,
+        "currency": "EUR",
+        "tech": false,
+        "market_value_pln": 14979.32,
+        "cost_basis_pln": 9308.88,
+        "unrealized_pln": 5670.44,
+        "unrealized_pct": 60.91,
+        "cost_source": "avg_price_x_fx",
+        "sell_fee_pln": 74.9
+      },
+      {
+        "ticker": "PKO",
+        "subaccount": "PLN",
+        "shares": 100.0,
+        "avg_price": 45.0,
+        "current_price": 48.0,
+        "currency": "USD",
+        "tech": false,
+        "market_value_pln": 19684.32,
+        "cost_basis_pln": 18454.05,
+        "unrealized_pln": 1230.27,
+        "unrealized_pct": 6.67,
+        "cost_source": "avg_price_x_fx",
+        "sell_fee_pln": 98.42
+      }
+    ],
+    "cost_basis_pln": 41049.85,
+    "market_value_pln": 52984.21,
+    "fee_pln": 264.92,
+    "belka_pln": 2076.04,
+    "net": 9593.4,
+    "xtb": {
+      "gross": 11934.36,
+      "fee": 264.92,
+      "after_fee": 11669.44,
+      "taxable": 10926.52,
+      "belka": 2076.04,
+      "net": 9593.4,
+      "market_value_pln": 52984.21
+    }
+  },
+  "xtb_residual": {
+    "realized": -3754.79,
+    "unrealized_gross": 11934.36,
+    "unrealized_net": 9593.4,
+    "total": 8179.57,
+    "xtb_value_pln": 53640.56,
+    "xtb_value_source": "positions+free_cash",
+    "mm_deposits_pln": 55463.42,
+    "mm_withdrawals_pln": 10002.43,
+    "mm_file": "Money Manager_04-12-2026.xlsx"
+  },
+  "realized": {
+    "total": 3393.25,
+    "by_ticker": {
+      "PANW": 3402.65,
+      "GOOGL": 1408.79,
+      "TSLA.DE": -818.16,
+      "MSFT": -707.89,
+      "NVDA": 588.13,
+      "OKLO": -295.84,
+      "SM": -227.32,
+      "RCKT": 206.6,
+      "AAKI.DE": 154.47,
+      "META": -140.75,
+      "VRT": -122.44,
+      "REPL": -116.2,
+      "ASML": 111.47,
+      "AEP": -107.54,
+      "AVGO": 95.28,
+      "VWCE.DE": -88.56,
+      "EXEL": 55.32,
+      "ISRG": -41.29,
+      "AMZN": 16.17,
+      "KURA": 15.17,
+      "TVTX": 11.75,
+      "DNLI": -11.75,
+      "P500.DE": -7.63,
+      "ETN": 6.19,
+      "GLBE": 6.02,
+      "CORT": 5.7,
+      "IQQH.DE": -4.67,
+      "MSTR": 1.06,
+      "2B76.DE": -0.63,
+      "AMD.DE": -0.51,
+      "18MK.DE": -0.5,
+      "VVSM.DE": 0.17
+    },
+    "by_subaccount": {
+      "EUR": -101.83,
+      "PLN": -75.56,
+      "USD": 3570.64
+    },
+    "detail": [
+      {
+        "ticker": "PANW",
+        "realized_pln": 3402.65,
+        "name": "Palo Alto",
+        "trades": 4,
+        "volume_sold": 4.5555,
+        "first_close": "2026-07-15",
+        "last_close": "2026-07-15",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "GOOGL",
+        "realized_pln": 1408.79,
+        "name": "Alphabet",
+        "trades": 8,
+        "volume_sold": 4.8855,
+        "first_close": "2025-09-03",
+        "last_close": "2026-02-13",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "realized_pln": 588.13,
+        "name": "Nvidia",
+        "trades": 8,
+        "volume_sold": 7.2676,
+        "first_close": "2025-08-12",
+        "last_close": "2025-08-15",
+        "subaccounts": [
+          "PLN"
+        ]
+      },
+      {
+        "ticker": "RCKT",
+        "realized_pln": 206.6,
+        "name": "Rocket Pharma",
+        "trades": 4,
+        "volume_sold": 129.7037,
+        "first_close": "2026-03-17",
+        "last_close": "2026-03-17",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "AAKI.DE",
+        "realized_pln": 154.47,
+        "name": "AI & Robotics",
+        "trades": 4,
+        "volume_sold": 33.0,
+        "first_close": "2025-08-12",
+        "last_close": "2025-08-13",
+        "subaccounts": [
+          "PLN"
+        ]
+      },
+      {
+        "ticker": "ASML",
+        "realized_pln": 111.47,
+        "name": "ASML",
+        "trades": 1,
+        "volume_sold": 0.7408,
+        "first_close": "2026-03-23",
+        "last_close": "2026-03-23",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "AVGO",
+        "realized_pln": 95.28,
+        "name": "Broadcom",
+        "trades": 3,
+        "volume_sold": 1.4273,
+        "first_close": "2025-10-06",
+        "last_close": "2026-07-15",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "EXEL",
+        "realized_pln": 55.32,
+        "name": "Exelixis",
+        "trades": 2,
+        "volume_sold": 11.3013,
+        "first_close": "2026-04-09",
+        "last_close": "2026-04-09",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "AMZN",
+        "realized_pln": 16.17,
+        "name": "Amazon",
+        "trades": 2,
+        "volume_sold": 1.0532,
+        "first_close": "2025-10-09",
+        "last_close": "2025-10-09",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "KURA",
+        "realized_pln": 15.17,
+        "name": "Kura Oncology",
+        "trades": 2,
+        "volume_sold": 41.2186,
+        "first_close": "2026-03-20",
+        "last_close": "2026-03-20",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "TVTX",
+        "realized_pln": 11.75,
+        "name": "Travere Therapeutics",
+        "trades": 2,
+        "volume_sold": 5.7855,
+        "first_close": "2026-03-16",
+        "last_close": "2026-03-16",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "ETN",
+        "realized_pln": 6.19,
+        "name": "Eaton",
+        "trades": 3,
+        "volume_sold": 4.9605,
+        "first_close": "2026-03-19",
+        "last_close": "2026-03-19",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "GLBE",
+        "realized_pln": 6.02,
+        "name": "Global-E",
+        "trades": 2,
+        "volume_sold": 16.237,
+        "first_close": "2026-04-07",
+        "last_close": "2026-04-07",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "CORT",
+        "realized_pln": 5.7,
+        "name": "Corcept",
+        "trades": 2,
+        "volume_sold": 14.7679,
+        "first_close": "2026-03-19",
+        "last_close": "2026-03-19",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "MSTR",
+        "realized_pln": 1.06,
+        "name": "Strategy",
+        "trades": 1,
+        "volume_sold": 0.4408,
+        "first_close": "2025-09-03",
+        "last_close": "2025-09-03",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "VVSM.DE",
+        "realized_pln": 0.17,
+        "name": "Semiconductor",
+        "trades": 4,
+        "volume_sold": 5.8349,
+        "first_close": "2026-01-07",
+        "last_close": "2026-01-07",
+        "subaccounts": [
+          "EUR"
+        ]
+      },
+      {
+        "ticker": "TSLA.DE",
+        "realized_pln": -818.16,
+        "name": "Tesla",
+        "trades": 7,
+        "volume_sold": 2.4422,
+        "first_close": "2025-08-13",
+        "last_close": "2026-02-11",
+        "subaccounts": [
+          "PLN"
+        ]
+      },
+      {
+        "ticker": "MSFT",
+        "realized_pln": -707.89,
+        "name": "Microsoft",
+        "trades": 10,
+        "volume_sold": 2.983,
+        "first_close": "2026-02-11",
+        "last_close": "2026-02-18",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "OKLO",
+        "realized_pln": -295.84,
+        "name": "Oklo Inc",
+        "trades": 6,
+        "volume_sold": 31.2947,
+        "first_close": "2026-03-16",
+        "last_close": "2026-03-20",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "SM",
+        "realized_pln": -227.32,
+        "name": "SM Energy",
+        "trades": 2,
+        "volume_sold": 15.6183,
+        "first_close": "2026-06-09",
+        "last_close": "2026-06-09",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "META",
+        "realized_pln": -140.75,
+        "name": "Meta",
+        "trades": 3,
+        "volume_sold": 0.3533,
+        "first_close": "2026-02-11",
+        "last_close": "2026-02-11",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "VRT",
+        "realized_pln": -122.44,
+        "name": "Vertiv",
+        "trades": 2,
+        "volume_sold": 3.7485,
+        "first_close": "2026-04-07",
+        "last_close": "2026-04-07",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "REPL",
+        "realized_pln": -116.2,
+        "name": "Replimune",
+        "trades": 2,
+        "volume_sold": 56.6134,
+        "first_close": "2026-03-16",
+        "last_close": "2026-03-16",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "AEP",
+        "realized_pln": -107.54,
+        "name": "AEP",
+        "trades": 5,
+        "volume_sold": 8.4736,
+        "first_close": "2026-03-16",
+        "last_close": "2026-03-23",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "VWCE.DE",
+        "realized_pln": -88.56,
+        "name": "FTSE All-World",
+        "trades": 12,
+        "volume_sold": 12.0543,
+        "first_close": "2026-03-13",
+        "last_close": "2026-03-13",
+        "subaccounts": [
+          "EUR"
+        ]
+      },
+      {
+        "ticker": "ISRG",
+        "realized_pln": -41.29,
+        "name": "Intuitive",
+        "trades": 1,
+        "volume_sold": 0.2488,
+        "first_close": "2025-09-18",
+        "last_close": "2025-09-18",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "DNLI",
+        "realized_pln": -11.75,
+        "name": "Denali Therapeutics",
+        "trades": 2,
+        "volume_sold": 9.4834,
+        "first_close": "2026-03-16",
+        "last_close": "2026-03-16",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "P500.DE",
+        "realized_pln": -7.63,
+        "name": "S&P 500",
+        "trades": 7,
+        "volume_sold": 32.9765,
+        "first_close": "2025-12-15",
+        "last_close": "2026-02-18",
+        "subaccounts": [
+          "EUR"
+        ]
+      },
+      {
+        "ticker": "IQQH.DE",
+        "realized_pln": -4.67,
+        "name": "Global Clean Energy",
+        "trades": 8,
+        "volume_sold": 98.8862,
+        "first_close": "2026-01-07",
+        "last_close": "2026-01-07",
+        "subaccounts": [
+          "EUR"
+        ]
+      },
+      {
+        "ticker": "2B76.DE",
+        "realized_pln": -0.63,
+        "name": "Automation & Robotics",
+        "trades": 2,
+        "volume_sold": 24.5889,
+        "first_close": "2026-01-07",
+        "last_close": "2026-01-07",
+        "subaccounts": [
+          "EUR"
+        ]
+      },
+      {
+        "ticker": "AMD.DE",
+        "realized_pln": -0.51,
+        "name": "AMD",
+        "trades": 1,
+        "volume_sold": 0.0989,
+        "first_close": "2025-09-19",
+        "last_close": "2025-09-19",
+        "subaccounts": [
+          "USD"
+        ]
+      },
+      {
+        "ticker": "18MK.DE",
+        "realized_pln": -0.5,
+        "name": "MSCI India",
+        "trades": 1,
+        "volume_sold": 0.3944,
+        "first_close": "2026-01-07",
+        "last_close": "2026-01-07",
+        "subaccounts": [
+          "EUR"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-07-15",
+        "ticker": "AVGO",
+        "net_profit_pln": 56.86
+      },
+      {
+        "date": "2026-07-15",
+        "ticker": "PANW",
+        "net_profit_pln": 1467.24
+      },
+      {
+        "date": "2026-07-15",
+        "ticker": "PANW",
+        "net_profit_pln": 1516.27
+      },
+      {
+        "date": "2026-07-15",
+        "ticker": "PANW",
+        "net_profit_pln": 18.76
+      },
+      {
+        "date": "2026-07-15",
+        "ticker": "PANW",
+        "net_profit_pln": 400.38
+      },
+      {
+        "date": "2026-06-09",
+        "ticker": "SM",
+        "net_profit_pln": -8.97
+      },
+      {
+        "date": "2026-06-09",
+        "ticker": "SM",
+        "net_profit_pln": -218.35
+      },
+      {
+        "date": "2026-04-09",
+        "ticker": "EXEL",
+        "net_profit_pln": 1.57
+      },
+      {
+        "date": "2026-04-09",
+        "ticker": "EXEL",
+        "net_profit_pln": 53.76
+      },
+      {
+        "date": "2026-04-07",
+        "ticker": "VRT",
+        "net_profit_pln": -97.97
+      },
+      {
+        "date": "2026-04-07",
+        "ticker": "VRT",
+        "net_profit_pln": -24.46
+      },
+      {
+        "date": "2026-04-07",
+        "ticker": "GLBE",
+        "net_profit_pln": 5.91
+      },
+      {
+        "date": "2026-04-07",
+        "ticker": "GLBE",
+        "net_profit_pln": 0.11
+      },
+      {
+        "date": "2026-03-23",
+        "ticker": "ASML",
+        "net_profit_pln": 111.47
+      },
+      {
+        "date": "2026-03-23",
+        "ticker": "AEP",
+        "net_profit_pln": -79.36
+      },
+      {
+        "date": "2026-03-23",
+        "ticker": "AEP",
+        "net_profit_pln": -26.39
+      },
+      {
+        "date": "2026-03-20",
+        "ticker": "OKLO",
+        "net_profit_pln": -107.35
+      },
+      {
+        "date": "2026-03-20",
+        "ticker": "OKLO",
+        "net_profit_pln": -10.38
+      },
+      {
+        "date": "2026-03-20",
+        "ticker": "KURA",
+        "net_profit_pln": 15.09
+      },
+      {
+        "date": "2026-03-20",
+        "ticker": "KURA",
+        "net_profit_pln": 0.07
+      },
+      {
+        "date": "2026-03-19",
+        "ticker": "CORT",
+        "net_profit_pln": 5.22
+      },
+      {
+        "date": "2026-03-19",
+        "ticker": "CORT",
+        "net_profit_pln": 0.48
+      },
+      {
+        "date": "2026-03-19",
+        "ticker": "ETN",
+        "net_profit_pln": 1.3
+      },
+      {
+        "date": "2026-03-19",
+        "ticker": "ETN",
+        "net_profit_pln": 3.73
+      },
+      {
+        "date": "2026-03-19",
+        "ticker": "ETN",
+        "net_profit_pln": 1.16
+      },
+      {
+        "date": "2026-03-17",
+        "ticker": "RCKT",
+        "net_profit_pln": 202.08
+      },
+      {
+        "date": "2026-03-17",
+        "ticker": "RCKT",
+        "net_profit_pln": 3.37
+      },
+      {
+        "date": "2026-03-17",
+        "ticker": "RCKT",
+        "net_profit_pln": 1.15
+      },
+      {
+        "date": "2026-03-17",
+        "ticker": "RCKT",
+        "net_profit_pln": 0.0
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "OKLO",
+        "net_profit_pln": -85.23
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "OKLO",
+        "net_profit_pln": -28.21
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "TVTX",
+        "net_profit_pln": 10.26
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "TVTX",
+        "net_profit_pln": 1.49
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "OKLO",
+        "net_profit_pln": -56.05
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "OKLO",
+        "net_profit_pln": -8.62
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "DNLI",
+        "net_profit_pln": -11.16
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "DNLI",
+        "net_profit_pln": -0.6
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "REPL",
+        "net_profit_pln": -114.97
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "REPL",
+        "net_profit_pln": -1.23
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "AEP",
+        "net_profit_pln": -1.42
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "AEP",
+        "net_profit_pln": -0.22
+      },
+      {
+        "date": "2026-03-16",
+        "ticker": "AEP",
+        "net_profit_pln": -0.15
+      },
+      {
+        "date": "2026-03-13",
+        "ticker": "VWCE.DE",
+        "net_profit_pln": -3.63
+      },
+      {
+        "date": "2026-03-13",
+        "ticker": "VWCE.DE",
+        "net_profit_pln": -28.67
+      },
+      {
+        "date": "2026-03-13",
+        "ticker": "VWCE.DE",
+        "net_profit_pln": -3.24
+      },
+      {
+        "date": "2026-03-13",
+        "ticker": "VWCE.DE",
+        "net_profit_pln": -2.35
+      },
+      {
+        "date": "2026-03-13",
+        "ticker": "VWCE.DE",
+        "net_profit_pln": -7.47
+      },
+      {
+        "date": "2026-03-13",
+        "ticker": "VWCE.DE",
+        "net_profit_pln": -1.11
+      },
+      {
+        "date": "2026-03-13",
+        "ticker": "VWCE.DE",
+        "net_profit_pln": -13.91
+      },
+      {
+        "date": "2026-03-13",
+        "ticker": "VWCE.DE",
+        "net_profit_pln": -5.03
+      },
+      {
+        "date": "2026-03-13",
+        "ticker": "VWCE.DE",
+        "net_profit_pln": -0.64
+      },
+      {
+        "date": "2026-03-13",
+        "ticker": "VWCE.DE",
+        "net_profit_pln": -10.62
+      },
+      {
+        "date": "2026-03-13",
+        "ticker": "VWCE.DE",
+        "net_profit_pln": -11.26
+      },
+      {
+        "date": "2026-03-13",
+        "ticker": "VWCE.DE",
+        "net_profit_pln": -0.64
+      },
+      {
+        "date": "2026-02-18",
+        "ticker": "P500.DE",
+        "net_profit_pln": -0.13
+      },
+      {
+        "date": "2026-02-18",
+        "ticker": "P500.DE",
+        "net_profit_pln": -6.87
+      },
+      {
+        "date": "2026-02-18",
+        "ticker": "P500.DE",
+        "net_profit_pln": -0.13
+      },
+      {
+        "date": "2026-02-18",
+        "ticker": "P500.DE",
+        "net_profit_pln": -0.42
+      },
+      {
+        "date": "2026-02-18",
+        "ticker": "P500.DE",
+        "net_profit_pln": -0.08
+      },
+      {
+        "date": "2026-02-18",
+        "ticker": "MSFT",
+        "net_profit_pln": -38.23
+      },
+      {
+        "date": "2026-02-13",
+        "ticker": "MSFT",
+        "net_profit_pln": -4.44
+      },
+      {
+        "date": "2026-02-13",
+        "ticker": "MSFT",
+        "net_profit_pln": -0.89
+      },
+      {
+        "date": "2026-02-13",
+        "ticker": "GOOGL",
+        "net_profit_pln": 360.96
+      },
+      {
+        "date": "2026-02-13",
+        "ticker": "GOOGL",
+        "net_profit_pln": 77.37
+      },
+      {
+        "date": "2026-02-13",
+        "ticker": "GOOGL",
+        "net_profit_pln": 31.3
+      },
+      {
+        "date": "2026-02-13",
+        "ticker": "GOOGL",
+        "net_profit_pln": 612.04
+      },
+      {
+        "date": "2026-02-11",
+        "ticker": "TSLA.DE",
+        "net_profit_pln": -219.94
+      },
+      {
+        "date": "2026-02-11",
+        "ticker": "TSLA.DE",
+        "net_profit_pln": -24.47
+      },
+      {
+        "date": "2026-02-11",
+        "ticker": "MSFT",
+        "net_profit_pln": -87.02
+      },
+      {
+        "date": "2026-02-11",
+        "ticker": "MSFT",
+        "net_profit_pln": -12.09
+      },
+      {
+        "date": "2026-02-11",
+        "ticker": "MSFT",
+        "net_profit_pln": -54.22
+      },
+      {
+        "date": "2026-02-11",
+        "ticker": "MSFT",
+        "net_profit_pln": -173.62
+      },
+      {
+        "date": "2026-02-11",
+        "ticker": "MSFT",
+        "net_profit_pln": -6.31
+      },
+      {
+        "date": "2026-02-11",
+        "ticker": "MSFT",
+        "net_profit_pln": -324.69
+      },
+      {
+        "date": "2026-02-11",
+        "ticker": "MSFT",
+        "net_profit_pln": -6.38
+      },
+      {
+        "date": "2026-02-11",
+        "ticker": "META",
+        "net_profit_pln": -6.7
+      },
+      {
+        "date": "2026-02-11",
+        "ticker": "META",
+        "net_profit_pln": -133.16
+      },
+      {
+        "date": "2026-02-11",
+        "ticker": "META",
+        "net_profit_pln": -0.89
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "2B76.DE",
+        "net_profit_pln": -0.04
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "2B76.DE",
+        "net_profit_pln": -0.59
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "VVSM.DE",
+        "net_profit_pln": -0.04
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "VVSM.DE",
+        "net_profit_pln": 0.0
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "VVSM.DE",
+        "net_profit_pln": 0.21
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "VVSM.DE",
+        "net_profit_pln": 0.0
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "IQQH.DE",
+        "net_profit_pln": 0.0
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "IQQH.DE",
+        "net_profit_pln": 0.0
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "IQQH.DE",
+        "net_profit_pln": -1.51
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "IQQH.DE",
+        "net_profit_pln": -1.47
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "IQQH.DE",
+        "net_profit_pln": -0.04
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "IQQH.DE",
+        "net_profit_pln": -1.64
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "IQQH.DE",
+        "net_profit_pln": 0.0
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "IQQH.DE",
+        "net_profit_pln": 0.0
+      },
+      {
+        "date": "2026-01-07",
+        "ticker": "18MK.DE",
+        "net_profit_pln": -0.5
+      },
+      {
+        "date": "2025-12-15",
+        "ticker": "P500.DE",
+        "net_profit_pln": 0.0
+      },
+      {
+        "date": "2025-12-15",
+        "ticker": "P500.DE",
+        "net_profit_pln": 0.0
+      },
+      {
+        "date": "2025-10-09",
+        "ticker": "AMZN",
+        "net_profit_pln": 0.8
+      },
+      {
+        "date": "2025-10-09",
+        "ticker": "AMZN",
+        "net_profit_pln": 15.36
+      },
+      {
+        "date": "2025-10-06",
+        "ticker": "AVGO",
+        "net_profit_pln": 47.13
+      },
+      {
+        "date": "2025-10-06",
+        "ticker": "AVGO",
+        "net_profit_pln": -8.72
+      },
+      {
+        "date": "2025-09-19",
+        "ticker": "AMD.DE",
+        "net_profit_pln": -0.51
+      },
+      {
+        "date": "2025-09-18",
+        "ticker": "GOOGL",
+        "net_profit_pln": 194.85
+      },
+      {
+        "date": "2025-09-18",
+        "ticker": "GOOGL",
+        "net_profit_pln": 55.9
+      },
+      {
+        "date": "2025-09-18",
+        "ticker": "ISRG",
+        "net_profit_pln": -41.29
+      },
+      {
+        "date": "2025-09-03",
+        "ticker": "GOOGL",
+        "net_profit_pln": 10.26
+      },
+      {
+        "date": "2025-09-03",
+        "ticker": "GOOGL",
+        "net_profit_pln": 66.1
+      },
+      {
+        "date": "2025-09-03",
+        "ticker": "MSTR",
+        "net_profit_pln": 1.06
+      },
+      {
+        "date": "2025-08-15",
+        "ticker": "NVDA",
+        "net_profit_pln": 53.71
+      },
+      {
+        "date": "2025-08-15",
+        "ticker": "NVDA",
+        "net_profit_pln": 16.04
+      },
+      {
+        "date": "2025-08-15",
+        "ticker": "NVDA",
+        "net_profit_pln": 129.17
+      },
+      {
+        "date": "2025-08-13",
+        "ticker": "TSLA.DE",
+        "net_profit_pln": -151.02
+      },
+      {
+        "date": "2025-08-13",
+        "ticker": "TSLA.DE",
+        "net_profit_pln": -14.54
+      },
+      {
+        "date": "2025-08-13",
+        "ticker": "AAKI.DE",
+        "net_profit_pln": 3.88
+      },
+      {
+        "date": "2025-08-13",
+        "ticker": "AAKI.DE",
+        "net_profit_pln": 92.97
+      },
+      {
+        "date": "2025-08-13",
+        "ticker": "TSLA.DE",
+        "net_profit_pln": -174.62
+      },
+      {
+        "date": "2025-08-13",
+        "ticker": "TSLA.DE",
+        "net_profit_pln": -9.8
+      },
+      {
+        "date": "2025-08-13",
+        "ticker": "TSLA.DE",
+        "net_profit_pln": -223.77
+      },
+      {
+        "date": "2025-08-12",
+        "ticker": "NVDA",
+        "net_profit_pln": 34.62
+      },
+      {
+        "date": "2025-08-12",
+        "ticker": "NVDA",
+        "net_profit_pln": 17.21
+      },
+      {
+        "date": "2025-08-12",
+        "ticker": "NVDA",
+        "net_profit_pln": 96.18
+      },
+      {
+        "date": "2025-08-12",
+        "ticker": "NVDA",
+        "net_profit_pln": 40.46
+      },
+      {
+        "date": "2025-08-12",
+        "ticker": "NVDA",
+        "net_profit_pln": 200.74
+      },
+      {
+        "date": "2025-08-12",
+        "ticker": "AAKI.DE",
+        "net_profit_pln": 0.87
+      },
+      {
+        "date": "2025-08-12",
+        "ticker": "AAKI.DE",
+        "net_profit_pln": 56.75
+      }
+    ]
+  },
+  "dividends": {
+    "total": 125.26,
+    "by_ticker": {
+      "GOOGL": 49.89,
+      "CME": 17.31,
+      "LLY": 11.26,
+      "SM": 10.83,
+      "CI": 9.61,
+      "NVDA": 9.27,
+      "MSFT": 5.06,
+      "SPGI": 3.89,
+      "GM": 2.93,
+      "AVGO": 2.56,
+      "PWR": 1.41,
+      "META": 1.01,
+      "MBGL": 0.24
+    },
+    "by_subaccount": {
+      "IKE": 4.13,
+      "PLN": 21.2,
+      "USD": 99.93
+    }
+  },
+  "cash_flows": {
+    "deposits": 76152.39,
+    "withdrawals": 30960.58,
+    "net_invested": 45191.81,
+    "by_subaccount": {
+      "EUR": {
+        "deposits": 6591.45,
+        "withdrawals": 7551.33,
+        "transfers": 996.44,
+        "net_invested": 36.56,
+        "other": 0.0
+      },
+      "IKE": {
+        "deposits": 0.0,
+        "withdrawals": 0.0,
+        "transfers": 2003.37,
+        "net_invested": 2003.37,
+        "other": 0.04
+      },
+      "PLN": {
+        "deposits": 51884.8,
+        "withdrawals": 21002.59,
+        "transfers": -26832.69,
+        "net_invested": 4049.52,
+        "other": 2.16
+      },
+      "USD": {
+        "deposits": 17676.14,
+        "withdrawals": 2406.66,
+        "transfers": 23716.6,
+        "net_invested": 38986.08,
+        "other": 4.85
+      }
+    },
+    "timeline": [
+      {
+        "date": "2024-11-25",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 479.93,
+        "amount_pln": 479.93,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Blik(Payu) deposit, PayU provider transaction id=X362M5MN98241125GUEST000P01, PayU merchant reference id=6218300, id=15080463",
+        "source": "XTB",
+        "id": "664218796"
+      },
+      {
+        "date": "2024-11-25",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -479.93,
+        "amount_pln": -479.93,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Withdrawal from 51329629",
+        "source": "XTB",
+        "id": "664318132"
+      },
+      {
+        "date": "2024-11-28",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 503.0,
+        "amount_pln": 503.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Blik(Payu) deposit, PayU provider transaction id=G3R4SFHMXQ241128GUEST000P01, PayU merchant reference id=6249772, id=15155549",
+        "source": "XTB",
+        "id": "666655290"
+      },
+      {
+        "date": "2024-11-28",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 352.53,
+        "amount_pln": 352.53,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Blik(Payu) deposit, PayU provider transaction id=2FXRNXHT3D241128GUEST000P01, PayU merchant reference id=6249796, id=15155591",
+        "source": "XTB",
+        "id": "666656418"
+      },
+      {
+        "date": "2024-12-02",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1986.0,
+        "amount_pln": 1986.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Card deposit, PayU provider transaction id=BNLHSFFDNW241202GUEST000P01, PayU merchant reference id=6284554, id=15232369",
+        "source": "XTB",
+        "id": "668702478"
+      },
+      {
+        "date": "2024-12-05",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1000.0,
+        "amount_pln": 1000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Blik(Payu) deposit, PayU provider transaction id=XKNT2S6CLT241205GUEST000P01, PayU merchant reference id=6321202, id=15313222",
+        "source": "XTB",
+        "id": "671639887"
+      },
+      {
+        "date": "2024-12-05",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 333.0,
+        "amount_pln": 333.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Blik(Payu) deposit, PayU provider transaction id=HKH6D4ZTDM241205GUEST000P01, PayU merchant reference id=6321281, id=15313413",
+        "source": "XTB",
+        "id": "671641741"
+      },
+      {
+        "date": "2024-12-05",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 4.34,
+        "amount_pln": 4.34,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Blik(Payu) deposit, PayU provider transaction id=2L4D8RRHPM241205GUEST000P01, PayU merchant reference id=6321352, id=15313509",
+        "source": "XTB",
+        "id": "671643193"
+      },
+      {
+        "date": "2024-12-05",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1000.0,
+        "amount_pln": 1000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Blik(Payu) deposit, PayU provider transaction id=5ZGHXXPTCQ241205GUEST000P01, PayU merchant reference id=6322708, id=15316515",
+        "source": "XTB",
+        "id": "671751940"
+      },
+      {
+        "date": "2024-12-06",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1000.0,
+        "amount_pln": 1000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Blik(Payu) deposit, PayU provider transaction id=MB366RJSWD241206GUEST000P01, PayU merchant reference id=6340700, id=15355171",
+        "source": "XTB",
+        "id": "672806736"
+      },
+      {
+        "date": "2024-12-18",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2000.0,
+        "amount_pln": 2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Blik(Payu) deposit, PayU provider transaction id=BF41X2SH1Z241218GUEST000P01, PayU merchant reference id=6478038, id=15652011",
+        "source": "XTB",
+        "id": "681250458"
+      },
+      {
+        "date": "2024-12-27",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2000.0,
+        "amount_pln": 2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Blik(Payu) deposit, PayU provider transaction id=V77571BMHW241227GUEST000P01, PayU merchant reference id=6558807, id=15820584",
+        "source": "XTB",
+        "id": "685843044"
+      },
+      {
+        "date": "2024-12-27",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.02,
+        "amount_pln": 0.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "686033148"
+      },
+      {
+        "date": "2024-12-27",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "686033149"
+      },
+      {
+        "date": "2024-12-27",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.12,
+        "amount_pln": 0.12,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "686036091"
+      },
+      {
+        "date": "2024-12-27",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.04,
+        "amount_pln": -0.04,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "686036092"
+      },
+      {
+        "date": "2024-12-27",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.04,
+        "amount_pln": 0.04,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "686090094"
+      },
+      {
+        "date": "2024-12-27",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "686090095"
+      },
+      {
+        "date": "2024-12-27",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.02,
+        "amount_pln": 0.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "686096912"
+      },
+      {
+        "date": "2024-12-27",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "686096913"
+      },
+      {
+        "date": "2024-12-27",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2000.0,
+        "amount_pln": 2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Blik(Payu) deposit, PayU provider transaction id=364R5VQSLX241227GUEST000P01, PayU merchant reference id=6561673, id=15827782",
+        "source": "XTB",
+        "id": "686345748"
+      },
+      {
+        "date": "2025-01-09",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1005.0,
+        "amount_pln": 1005.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Blik(Payu) deposit, PayU provider transaction id=QBSTHC9RP3250109GUEST000P01, PayU merchant reference id=6696981, id=16117095",
+        "source": "XTB",
+        "id": "694706619"
+      },
+      {
+        "date": "2025-03-17",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.74,
+        "amount_pln": 0.74,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD 0.2000/ SHR",
+        "source": "XTB",
+        "id": "750774384"
+      },
+      {
+        "date": "2025-03-17",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.22,
+        "amount_pln": -0.22,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "750774385"
+      },
+      {
+        "date": "2025-03-17",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 3.05,
+        "amount_pln": 3.05,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD 0.2000/ SHR",
+        "source": "XTB",
+        "id": "750792211"
+      },
+      {
+        "date": "2025-03-17",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.92,
+        "amount_pln": -0.92,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "750792212"
+      },
+      {
+        "date": "2025-04-02",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.12,
+        "amount_pln": 0.12,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "765010806"
+      },
+      {
+        "date": "2025-04-02",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.04,
+        "amount_pln": -0.04,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "765010807"
+      },
+      {
+        "date": "2025-04-02",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.02,
+        "amount_pln": 0.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "765018056"
+      },
+      {
+        "date": "2025-04-02",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "765018057"
+      },
+      {
+        "date": "2025-04-02",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.01,
+        "amount_pln": 0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "765067758"
+      },
+      {
+        "date": "2025-04-02",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.04,
+        "amount_pln": 0.04,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "765104724"
+      },
+      {
+        "date": "2025-04-02",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "765104725"
+      },
+      {
+        "date": "2025-04-02",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.08,
+        "amount_pln": 0.08,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "765192319"
+      },
+      {
+        "date": "2025-04-02",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.02,
+        "amount_pln": -0.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "765192320"
+      },
+      {
+        "date": "2025-04-02",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.02,
+        "amount_pln": 0.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "765204790"
+      },
+      {
+        "date": "2025-04-02",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "765204791"
+      },
+      {
+        "date": "2025-06-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 3.08,
+        "amount_pln": 3.08,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "843275525"
+      },
+      {
+        "date": "2025-06-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.92,
+        "amount_pln": -0.92,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "843275526"
+      },
+      {
+        "date": "2025-06-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.74,
+        "amount_pln": 0.74,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "843296941"
+      },
+      {
+        "date": "2025-06-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.22,
+        "amount_pln": -0.22,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "843296942"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.01,
+        "amount_pln": 0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "860904770"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.11,
+        "amount_pln": 0.11,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "860941414"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.03,
+        "amount_pln": -0.03,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "860941415"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.02,
+        "amount_pln": 0.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "860945468"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "860945469"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.07,
+        "amount_pln": 0.07,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "860962498"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.02,
+        "amount_pln": -0.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "860962499"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.02,
+        "amount_pln": 0.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "861170715"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "861170716"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.04,
+        "amount_pln": 0.04,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "861178864"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "861178865"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest Tax 2025-06",
+        "source": "XTB",
+        "id": "862246479"
+      },
+      {
+        "date": "2025-07-03",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.01,
+        "amount_pln": 0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest 2025-06",
+        "source": "XTB",
+        "id": "862384188"
+      },
+      {
+        "date": "2025-07-30",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 611.31,
+        "amount_pln": 2263.8,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Pekao S.A. deposit, Pekao S.A. provider transaction id=IP2507300031610R, Pekao S.A. merchant reference id=763164, id=21919582",
+        "source": "XTB",
+        "id": "886908646"
+      },
+      {
+        "date": "2025-08-05",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest Tax 2025-07",
+        "source": "XTB",
+        "id": "893773051"
+      },
+      {
+        "date": "2025-08-05",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.01,
+        "amount_pln": 0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest 2025-07",
+        "source": "XTB",
+        "id": "893922553"
+      },
+      {
+        "date": "2025-08-13",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -6173.01,
+        "amount_pln": -6173.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Withdrawal from 51329629",
+        "source": "XTB",
+        "id": "902769156"
+      },
+      {
+        "date": "2025-08-15",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2000.0,
+        "amount_pln": 2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=04005a47-125e-4394-b418-cc7ee978d153, Adyen BLIK, id=22428404",
+        "source": "XTB",
+        "id": "905827391"
+      },
+      {
+        "date": "2025-08-15",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 4404.04,
+        "amount_pln": 4404.04,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=5cd8f7ed-0b9a-4380-a3a2-c8602be8fd2a, Adyen BLIK, id=22429035",
+        "source": "XTB",
+        "id": "905847229"
+      },
+      {
+        "date": "2025-08-15",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -6404.04,
+        "amount_pln": -6404.04,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.273381",
+        "source": "XTB",
+        "id": "905849541"
+      },
+      {
+        "date": "2025-08-15",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 1750.74,
+        "amount_pln": 6398.25,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.273381",
+        "source": "XTB",
+        "id": "905849542"
+      },
+      {
+        "date": "2025-08-16",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -1895.05,
+        "amount_pln": -1895.05,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.272522",
+        "source": "XTB",
+        "id": "905915288"
+      },
+      {
+        "date": "2025-08-16",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 516.44,
+        "amount_pln": 1887.38,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.272522",
+        "source": "XTB",
+        "id": "905915289"
+      },
+      {
+        "date": "2025-09-03",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.06,
+        "amount_pln": -0.06,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest Tax 2025-08",
+        "source": "XTB",
+        "id": "923349657"
+      },
+      {
+        "date": "2025-09-03",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.29,
+        "amount_pln": 0.29,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest 2025-08",
+        "source": "XTB",
+        "id": "923400904"
+      },
+      {
+        "date": "2025-09-03",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.28,
+        "amount_pln": 1.03,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest 2025-08",
+        "source": "XTB",
+        "id": "923882876"
+      },
+      {
+        "date": "2025-09-03",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.06,
+        "amount_pln": -0.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest Tax 2025-08",
+        "source": "XTB",
+        "id": "923882877"
+      },
+      {
+        "date": "2025-09-09",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 50.0,
+        "amount_pln": 50.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "PayPal deposit, PayPal provider transaction id=1T092345V7977541P, PayPal merchant reference id=2943800, id=23073383",
+        "source": "XTB",
+        "id": "929755941"
+      },
+      {
+        "date": "2025-09-11",
+        "type": "dividend",
+        "ticker": "MSFT",
+        "amount": 0.19,
+        "amount_pln": 0.69,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD 0.8300/ SHR",
+        "source": "XTB",
+        "id": "931474441"
+      },
+      {
+        "date": "2025-09-11",
+        "type": "withholding_tax",
+        "ticker": "MSFT",
+        "amount": -0.06,
+        "amount_pln": -0.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD WHT 30%",
+        "source": "XTB",
+        "id": "931474442"
+      },
+      {
+        "date": "2025-09-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.73,
+        "amount_pln": 0.73,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "935626952"
+      },
+      {
+        "date": "2025-09-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.22,
+        "amount_pln": -0.22,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "935626953"
+      },
+      {
+        "date": "2025-09-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.02,
+        "amount_pln": 0.07,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "935634428"
+      },
+      {
+        "date": "2025-09-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.01,
+        "amount_pln": -0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "935634429"
+      },
+      {
+        "date": "2025-09-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.51,
+        "amount_pln": 1.85,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "935638212"
+      },
+      {
+        "date": "2025-09-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.15,
+        "amount_pln": -0.54,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "935638213"
+      },
+      {
+        "date": "2025-09-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 3.02,
+        "amount_pln": 3.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "935640431"
+      },
+      {
+        "date": "2025-09-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.91,
+        "amount_pln": -0.91,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "935640432"
+      },
+      {
+        "date": "2025-09-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.63,
+        "amount_pln": 2.28,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "935643560"
+      },
+      {
+        "date": "2025-09-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.19,
+        "amount_pln": -0.69,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "935643561"
+      },
+      {
+        "date": "2025-09-15",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -52.85,
+        "amount_pln": -52.85,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.275446",
+        "source": "XTB",
+        "id": "936642885"
+      },
+      {
+        "date": "2025-09-15",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 14.55,
+        "amount_pln": 52.77,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.275446",
+        "source": "XTB",
+        "id": "936642886"
+      },
+      {
+        "date": "2025-09-18",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2000.0,
+        "amount_pln": 2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=115b7a64-c217-46b3-b6ae-72433e4eac34, Adyen BLIK, id=23371052",
+        "source": "XTB",
+        "id": "940918654"
+      },
+      {
+        "date": "2025-09-18",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -2000.0,
+        "amount_pln": -2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.275263",
+        "source": "XTB",
+        "id": "940919119"
+      },
+      {
+        "date": "2025-09-18",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 550.52,
+        "amount_pln": 1980.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.275263",
+        "source": "XTB",
+        "id": "940919120"
+      },
+      {
+        "date": "2025-09-19",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1000.0,
+        "amount_pln": 1000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=b8edc806-19a2-4f20-9581-67ce3d34e1c3, Adyen BLIK, id=23384443",
+        "source": "XTB",
+        "id": "941411485"
+      },
+      {
+        "date": "2025-09-19",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -1000.0,
+        "amount_pln": -1000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.274405",
+        "source": "XTB",
+        "id": "941411754"
+      },
+      {
+        "date": "2025-09-19",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 274.4,
+        "amount_pln": 991.54,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.274405",
+        "source": "XTB",
+        "id": "941411758"
+      },
+      {
+        "date": "2025-09-29",
+        "type": "dividend",
+        "ticker": "META",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "META.US USD 0.5250/ SHR",
+        "source": "XTB",
+        "id": "950864955"
+      },
+      {
+        "date": "2025-09-29",
+        "type": "dividend",
+        "ticker": "META",
+        "amount": 0.18,
+        "amount_pln": 0.66,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "META.US USD 0.5250/ SHR",
+        "source": "XTB",
+        "id": "950890009"
+      },
+      {
+        "date": "2025-09-29",
+        "type": "withholding_tax",
+        "ticker": "META",
+        "amount": -0.05,
+        "amount_pln": -0.18,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "META.US USD WHT 30%",
+        "source": "XTB",
+        "id": "950890010"
+      },
+      {
+        "date": "2025-09-30",
+        "type": "dividend",
+        "ticker": "AVGO",
+        "amount": 0.18,
+        "amount_pln": 0.65,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "AVGO.US USD 0.5900/ SHR",
+        "source": "XTB",
+        "id": "952817354"
+      },
+      {
+        "date": "2025-09-30",
+        "type": "withholding_tax",
+        "ticker": "AVGO",
+        "amount": -0.05,
+        "amount_pln": -0.18,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "AVGO.US USD WHT 30%",
+        "source": "XTB",
+        "id": "952817355"
+      },
+      {
+        "date": "2025-09-30",
+        "type": "dividend",
+        "ticker": "AVGO",
+        "amount": 0.23,
+        "amount_pln": 0.84,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "AVGO.US USD 0.5900/ SHR",
+        "source": "XTB",
+        "id": "952819541"
+      },
+      {
+        "date": "2025-09-30",
+        "type": "withholding_tax",
+        "ticker": "AVGO",
+        "amount": -0.07,
+        "amount_pln": -0.25,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "AVGO.US USD WHT 30%",
+        "source": "XTB",
+        "id": "952819542"
+      },
+      {
+        "date": "2025-10-02",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.0,
+        "amount_pln": 0.0,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "955875215"
+      },
+      {
+        "date": "2025-10-02",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "955880212"
+      },
+      {
+        "date": "2025-10-02",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.0,
+        "amount_pln": 0.0,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "956008688"
+      },
+      {
+        "date": "2025-10-02",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.06,
+        "amount_pln": 0.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "956008829"
+      },
+      {
+        "date": "2025-10-02",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.02,
+        "amount_pln": -0.07,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "956008830"
+      },
+      {
+        "date": "2025-10-02",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "956130501"
+      },
+      {
+        "date": "2025-10-03",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest Tax 2025-09",
+        "source": "XTB",
+        "id": "959141109"
+      },
+      {
+        "date": "2025-10-03",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.02,
+        "amount_pln": 0.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest 2025-09",
+        "source": "XTB",
+        "id": "959170652"
+      },
+      {
+        "date": "2025-10-04",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2500.0,
+        "amount_pln": 2500.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=c6dc7848-6ec9-4267-8d4e-44f050c98f9b, Adyen BLIK, id=23859809",
+        "source": "XTB",
+        "id": "960620742"
+      },
+      {
+        "date": "2025-10-04",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -2500.01,
+        "amount_pln": -2500.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.273839",
+        "source": "XTB",
+        "id": "960620850"
+      },
+      {
+        "date": "2025-10-04",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 684.6,
+        "amount_pln": 2485.37,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.273839",
+        "source": "XTB",
+        "id": "960620851"
+      },
+      {
+        "date": "2025-10-23",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2000.0,
+        "amount_pln": 2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=069d7a39-abc7-4159-878d-4adab142365b, Adyen BLIK, id=24623295",
+        "source": "XTB",
+        "id": "987599323"
+      },
+      {
+        "date": "2025-10-23",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -2000.0,
+        "amount_pln": -2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.273373",
+        "source": "XTB",
+        "id": "987606832"
+      },
+      {
+        "date": "2025-10-23",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 546.74,
+        "amount_pln": 1991.77,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.273373",
+        "source": "XTB",
+        "id": "987606835"
+      },
+      {
+        "date": "2025-11-06",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.01,
+        "amount_pln": -0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest Tax 2025-10",
+        "source": "XTB",
+        "id": "1005660256"
+      },
+      {
+        "date": "2025-11-06",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.04,
+        "amount_pln": 0.15,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest 2025-10",
+        "source": "XTB",
+        "id": "1005807483"
+      },
+      {
+        "date": "2025-11-11",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 14.53,
+        "amount_pln": 14.53,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=dbc2f467-ed10-430d-8671-12e93ba3b099, Adyen BLIK, id=25297818",
+        "source": "XTB",
+        "id": "1011644597"
+      },
+      {
+        "date": "2025-11-11",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -14.53,
+        "amount_pln": -14.53,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.272616",
+        "source": "XTB",
+        "id": "1011645389"
+      },
+      {
+        "date": "2025-11-11",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 3.96,
+        "amount_pln": 14.5,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.272616",
+        "source": "XTB",
+        "id": "1011645390"
+      },
+      {
+        "date": "2025-11-20",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -10.08,
+        "amount_pln": -36.9,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:I2B|BA:3288829|IA:52581095|BR:PLPL|CID:612feb13-6a81-4fb1-838f-4b795619e9c0",
+        "source": "XTB",
+        "id": "1022853764"
+      },
+      {
+        "date": "2025-12-04",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 376.16,
+        "amount_pln": 1588.82,
+        "currency": "EUR",
+        "subaccount": "EUR",
+        "comment": "Pekao S.A. deposit, Pekao S.A. provider transaction id=QL5S49373431803Z, Pekao S.A. merchant reference id=998247, id=26018238",
+        "source": "XTB",
+        "id": "1038136937"
+      },
+      {
+        "date": "2025-12-04",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.01,
+        "amount_pln": -0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest Tax 2025-11",
+        "source": "XTB",
+        "id": "1039409742"
+      },
+      {
+        "date": "2025-12-04",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest 2025-11",
+        "source": "XTB",
+        "id": "1039527475"
+      },
+      {
+        "date": "2025-12-05",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 7.16,
+        "amount_pln": 30.28,
+        "currency": "EUR",
+        "subaccount": "EUR",
+        "comment": "eWallet OT|DIR:B2I|BA:3288826|IA:52581097|BR:PLPL|CID:ca0ccabb-2f0d-4c53-a6d6-b334eaae67f0",
+        "source": "XTB",
+        "id": "1041804204"
+      },
+      {
+        "date": "2025-12-11",
+        "type": "dividend",
+        "ticker": "MSFT",
+        "amount": 0.03,
+        "amount_pln": 0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD 0.9100/ SHR",
+        "source": "XTB",
+        "id": "1046799012"
+      },
+      {
+        "date": "2025-12-11",
+        "type": "withholding_tax",
+        "ticker": "MSFT",
+        "amount": -0.01,
+        "amount_pln": -0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1046799013"
+      },
+      {
+        "date": "2025-12-11",
+        "type": "dividend",
+        "ticker": "MSFT",
+        "amount": 0.21,
+        "amount_pln": 0.76,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD 0.9100/ SHR",
+        "source": "XTB",
+        "id": "1046841066"
+      },
+      {
+        "date": "2025-12-11",
+        "type": "withholding_tax",
+        "ticker": "MSFT",
+        "amount": -0.06,
+        "amount_pln": -0.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1046841067"
+      },
+      {
+        "date": "2025-12-11",
+        "type": "dividend",
+        "ticker": "MSFT",
+        "amount": 0.03,
+        "amount_pln": 0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD 0.9100/ SHR",
+        "source": "XTB",
+        "id": "1046891474"
+      },
+      {
+        "date": "2025-12-11",
+        "type": "withholding_tax",
+        "ticker": "MSFT",
+        "amount": -0.01,
+        "amount_pln": -0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1046891475"
+      },
+      {
+        "date": "2025-12-11",
+        "type": "dividend",
+        "ticker": "MSFT",
+        "amount": 0.15,
+        "amount_pln": 0.54,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD 0.9100/ SHR",
+        "source": "XTB",
+        "id": "1046971241"
+      },
+      {
+        "date": "2025-12-11",
+        "type": "withholding_tax",
+        "ticker": "MSFT",
+        "amount": -0.05,
+        "amount_pln": -0.18,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1046971242"
+      },
+      {
+        "date": "2025-12-11",
+        "type": "dividend",
+        "ticker": "MSFT",
+        "amount": 0.48,
+        "amount_pln": 1.73,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD 0.9100/ SHR",
+        "source": "XTB",
+        "id": "1046974119"
+      },
+      {
+        "date": "2025-12-11",
+        "type": "withholding_tax",
+        "ticker": "MSFT",
+        "amount": -0.14,
+        "amount_pln": -0.51,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1046974120"
+      },
+      {
+        "date": "2025-12-11",
+        "type": "dividend",
+        "ticker": "MSFT",
+        "amount": 0.91,
+        "amount_pln": 3.28,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD 0.9100/ SHR",
+        "source": "XTB",
+        "id": "1047017923"
+      },
+      {
+        "date": "2025-12-11",
+        "type": "withholding_tax",
+        "ticker": "MSFT",
+        "amount": -0.27,
+        "amount_pln": -0.97,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "MSFT.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1047017924"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.03,
+        "amount_pln": 0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1051961075"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.01,
+        "amount_pln": -0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1051961076"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.21,
+        "amount_pln": 0.76,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1051964704"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.06,
+        "amount_pln": -0.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1051964705"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1051965031"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.02,
+        "amount_pln": 0.07,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1051965995"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.01,
+        "amount_pln": -0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1051965996"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 3.0,
+        "amount_pln": 3.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1051967200"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.9,
+        "amount_pln": -0.9,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1051967201"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.15,
+        "amount_pln": 0.54,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1051989079"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.05,
+        "amount_pln": -0.18,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1051989080"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.63,
+        "amount_pln": 2.27,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1051989189"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.19,
+        "amount_pln": -0.68,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1051989190"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.24,
+        "amount_pln": 0.86,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1051991198"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.07,
+        "amount_pln": -0.25,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1051991199"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.72,
+        "amount_pln": 0.72,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1051993833"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.22,
+        "amount_pln": -0.22,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1051993834"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.42,
+        "amount_pln": 1.51,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1051995622"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.13,
+        "amount_pln": -0.47,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1051995623"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.21,
+        "amount_pln": 0.76,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1051996015"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.06,
+        "amount_pln": -0.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1051996016"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.21,
+        "amount_pln": 0.76,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1051996385"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.06,
+        "amount_pln": -0.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1051996386"
+      },
+      {
+        "date": "2025-12-23",
+        "type": "dividend",
+        "ticker": "META",
+        "amount": 0.18,
+        "amount_pln": 0.64,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "META.US USD 0.5250/ SHR",
+        "source": "XTB",
+        "id": "1061597486"
+      },
+      {
+        "date": "2025-12-23",
+        "type": "withholding_tax",
+        "ticker": "META",
+        "amount": -0.05,
+        "amount_pln": -0.18,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "META.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1061597487"
+      },
+      {
+        "date": "2025-12-23",
+        "type": "dividend",
+        "ticker": "META",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "META.US USD 0.5250/ SHR",
+        "source": "XTB",
+        "id": "1061767809"
+      },
+      {
+        "date": "2025-12-26",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.0,
+        "amount_pln": 0.0,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "1064279399"
+      },
+      {
+        "date": "2025-12-26",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "1064381333"
+      },
+      {
+        "date": "2025-12-26",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.06,
+        "amount_pln": 0.21,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "1064433437"
+      },
+      {
+        "date": "2025-12-26",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.02,
+        "amount_pln": -0.07,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD WHT 30%",
+        "source": "XTB",
+        "id": "1064433438"
+      },
+      {
+        "date": "2025-12-26",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.0,
+        "amount_pln": 0.0,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "1064446139"
+      },
+      {
+        "date": "2025-12-26",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "1064557279"
+      },
+      {
+        "date": "2026-01-07",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1181.81,
+        "amount_pln": 4972.35,
+        "currency": "EUR",
+        "subaccount": "EUR",
+        "comment": "Pekao S.A. deposit, Pekao S.A. provider transaction id=RA8S50087910253Z, Pekao S.A. merchant reference id=1069913, id=27073585",
+        "source": "XTB",
+        "id": "1077693347"
+      },
+      {
+        "date": "2026-01-15",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1000.0,
+        "amount_pln": 1000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=65297469-9c6b-469f-84bd-f9095cf76ad4, Adyen BLIK, id=27460937",
+        "source": "XTB",
+        "id": "1092192809"
+      },
+      {
+        "date": "2026-01-15",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -1002.6,
+        "amount_pln": -1002.6,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to EUR from TA: 51329629 to: 52581097, Exchange rate:0.236095",
+        "source": "XTB",
+        "id": "1092193220"
+      },
+      {
+        "date": "2026-01-15",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 236.7,
+        "amount_pln": 996.44,
+        "currency": "EUR",
+        "subaccount": "EUR",
+        "comment": "Currency conversion, PLN to EUR from TA: 51329629 to: 52581097, Exchange rate:0.236095",
+        "source": "XTB",
+        "id": "1092193221"
+      },
+      {
+        "date": "2026-02-11",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -1048.78,
+        "amount_pln": -1048.78,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Withdrawal from 51329629",
+        "source": "XTB",
+        "id": "1133625398"
+      },
+      {
+        "date": "2026-02-11",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -649.47,
+        "amount_pln": -2303.15,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:I2B|BA:3288829|IA:52581095|BR:PLPL|CID:54ff7c5d-832b-4bac-b06f-79fd0649782e",
+        "source": "XTB",
+        "id": "1133699224"
+      },
+      {
+        "date": "2026-02-11",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2300.71,
+        "amount_pln": 2300.71,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "eWallet OT|DIR:B2I|BA:3288825|IA:51329629|BR:PLPL|CID:96df6031-6cd0-4219-ab57-22987a9e0c96",
+        "source": "XTB",
+        "id": "1133701187"
+      },
+      {
+        "date": "2026-02-11",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -2300.71,
+        "amount_pln": -2300.71,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Withdrawal from 51329629",
+        "source": "XTB",
+        "id": "1133702336"
+      },
+      {
+        "date": "2026-02-26",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2000.0,
+        "amount_pln": 2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=4e98bbe0-0f77-4eff-bdba-0ee1091c99ec, Adyen BLIK, id=29308051",
+        "source": "XTB",
+        "id": "1151731431"
+      },
+      {
+        "date": "2026-02-26",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -2000.0,
+        "amount_pln": -2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "eWallet OT|DIR:I2B|BA:3288825|IA:51329629|BR:PLPL|CID:16192ada-5be4-4af4-8cf8-94fffeac0782",
+        "source": "XTB",
+        "id": "1151731674"
+      },
+      {
+        "date": "2026-02-26",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 552.58,
+        "amount_pln": 1970.17,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:B2I|BA:3288829|IA:52581095|BR:PLPL|CID:b0719613-407d-4009-81a3-ef4f2815d72d",
+        "source": "XTB",
+        "id": "1151732136"
+      },
+      {
+        "date": "2026-03-11",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2000.0,
+        "amount_pln": 2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=5e8bcbe5-bd09-49ed-a52a-eb31a9458dbc, Adyen BLIK, id=29994640",
+        "source": "XTB",
+        "id": "1173035968"
+      },
+      {
+        "date": "2026-03-11",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1000.0,
+        "amount_pln": 1000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=3d7bd109-f3d4-46c1-8a46-f405b23669b4, Adyen BLIK, id=29994806",
+        "source": "XTB",
+        "id": "1173041415"
+      },
+      {
+        "date": "2026-03-11",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -3000.0,
+        "amount_pln": -3000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "eWallet OT|DIR:I2B|BA:3288825|IA:51329629|BR:PLPL|CID:c2131f8c-c2ef-4e1e-a6e5-9806fd092053",
+        "source": "XTB",
+        "id": "1173042200"
+      },
+      {
+        "date": "2026-03-11",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 812.14,
+        "amount_pln": 2982.42,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:B2I|BA:3288829|IA:52581095|BR:PLPL|CID:72734dc9-61c9-4963-be7d-63eb1f53a4d6",
+        "source": "XTB",
+        "id": "1173044200"
+      },
+      {
+        "date": "2026-03-13",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -1770.12,
+        "amount_pln": -7551.33,
+        "currency": "EUR",
+        "subaccount": "EUR",
+        "comment": "eWallet OT|DIR:I2B|BA:3288826|IA:52581097|BR:PLPL|CID:36b65b1a-1075-4a76-8439-0119727eec3c",
+        "source": "XTB",
+        "id": "1176325917"
+      },
+      {
+        "date": "2026-03-13",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2018.38,
+        "amount_pln": 7473.46,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:B2I|BA:3288829|IA:52581095|BR:PLPL|CID:b9b9b784-f715-4ed5-85e4-ec5105ed8fd3",
+        "source": "XTB",
+        "id": "1176338220"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.03,
+        "amount_pln": 0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179251760"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.75,
+        "amount_pln": 0.75,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179252819"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.11,
+        "amount_pln": -0.11,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1179252820"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.21,
+        "amount_pln": 0.78,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179254265"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.03,
+        "amount_pln": -0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1179254266"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.42,
+        "amount_pln": 1.57,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179255420"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.06,
+        "amount_pln": -0.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1179255421"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.21,
+        "amount_pln": 0.78,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179256693"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.03,
+        "amount_pln": -0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1179256694"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.15,
+        "amount_pln": 0.56,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179257342"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.02,
+        "amount_pln": -0.07,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1179257343"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.27,
+        "amount_pln": 1.01,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179257900"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.04,
+        "amount_pln": -0.15,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1179257901"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179258023"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179261081"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 3.11,
+        "amount_pln": 3.11,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179261451"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.47,
+        "amount_pln": -0.47,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1179261452"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.21,
+        "amount_pln": 0.78,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179261913"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.03,
+        "amount_pln": -0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1179261914"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.2,
+        "amount_pln": 0.75,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179266674"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.03,
+        "amount_pln": -0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1179266675"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.42,
+        "amount_pln": 1.57,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2100/ SHR",
+        "source": "XTB",
+        "id": "1179267598"
+      },
+      {
+        "date": "2026-03-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.06,
+        "amount_pln": -0.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1179267599"
+      },
+      {
+        "date": "2026-03-21",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -1.0,
+        "amount_pln": -3.68,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:I2B|BA:3288829|IA:52581095|BR:PLPL|CID:8b1f89bc-593e-4498-90ce-aa314770ba20",
+        "source": "XTB",
+        "id": "1187808500"
+      },
+      {
+        "date": "2026-03-21",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1.0,
+        "amount_pln": 3.68,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:B2I|BA:3288829|IA:52581095|BR:PLPL|CID:665ddd48-3c44-458c-b4de-8cb52bc227d0",
+        "source": "XTB",
+        "id": "1187828708"
+      },
+      {
+        "date": "2026-03-25",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1901.56,
+        "amount_pln": 1901.56,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=2b94019d-ed71-4c0f-94c9-701f01541379, Adyen BLIK, id=30590673",
+        "source": "XTB",
+        "id": "1193941248"
+      },
+      {
+        "date": "2026-03-25",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -1500.0,
+        "amount_pln": -1500.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.269041",
+        "source": "XTB",
+        "id": "1194047738"
+      },
+      {
+        "date": "2026-03-25",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 403.56,
+        "amount_pln": 1482.64,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.269041",
+        "source": "XTB",
+        "id": "1194047742"
+      },
+      {
+        "date": "2026-03-27",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 550.0,
+        "amount_pln": 550.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=eba723db-fd86-4342-a485-cda2688a43c9, Adyen BLIK, id=30686721",
+        "source": "XTB",
+        "id": "1197608867"
+      },
+      {
+        "date": "2026-03-27",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -954.84,
+        "amount_pln": -954.84,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.267623",
+        "source": "XTB",
+        "id": "1197609550"
+      },
+      {
+        "date": "2026-03-27",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 255.53,
+        "amount_pln": 946.41,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.267623",
+        "source": "XTB",
+        "id": "1197609553"
+      },
+      {
+        "date": "2026-04-01",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.06,
+        "amount_pln": 0.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "1203067374"
+      },
+      {
+        "date": "2026-04-01",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.01,
+        "amount_pln": -0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1203067375"
+      },
+      {
+        "date": "2026-04-01",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.0,
+        "amount_pln": 0.0,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "1203068003"
+      },
+      {
+        "date": "2026-04-01",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.02,
+        "amount_pln": 0.07,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "1203390098"
+      },
+      {
+        "date": "2026-04-01",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.0,
+        "amount_pln": 0.0,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "1203401528"
+      },
+      {
+        "date": "2026-04-01",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.0,
+        "amount_pln": 0.0,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "1203404589"
+      },
+      {
+        "date": "2026-04-01",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "1203429373"
+      },
+      {
+        "date": "2026-04-01",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.0100/ SHR",
+        "source": "XTB",
+        "id": "1203434890"
+      },
+      {
+        "date": "2026-04-03",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.03,
+        "amount_pln": 0.03,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest 2026-03",
+        "source": "XTB",
+        "id": "1208334982"
+      },
+      {
+        "date": "2026-04-03",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.01,
+        "amount_pln": -0.01,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest Tax 2026-03",
+        "source": "XTB",
+        "id": "1208348127"
+      },
+      {
+        "date": "2026-04-03",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.07,
+        "amount_pln": -0.26,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest Tax 2026-03",
+        "source": "XTB",
+        "id": "1208771709"
+      },
+      {
+        "date": "2026-04-03",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.32,
+        "amount_pln": 1.18,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest 2026-03",
+        "source": "XTB",
+        "id": "1208915809"
+      },
+      {
+        "date": "2026-04-10",
+        "type": "dividend",
+        "ticker": "PWR",
+        "amount": 0.06,
+        "amount_pln": 0.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "PWR.US USD 0.1100/ SHR",
+        "source": "XTB",
+        "id": "1217606251"
+      },
+      {
+        "date": "2026-04-10",
+        "type": "withholding_tax",
+        "ticker": "PWR",
+        "amount": -0.01,
+        "amount_pln": -0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "PWR.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1217606252"
+      },
+      {
+        "date": "2026-04-10",
+        "type": "dividend",
+        "ticker": "PWR",
+        "amount": 0.16,
+        "amount_pln": 0.58,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "PWR.US USD 0.1100/ SHR",
+        "source": "XTB",
+        "id": "1217606283"
+      },
+      {
+        "date": "2026-04-10",
+        "type": "withholding_tax",
+        "ticker": "PWR",
+        "amount": -0.02,
+        "amount_pln": -0.07,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "PWR.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1217606284"
+      },
+      {
+        "date": "2026-05-04",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.06,
+        "amount_pln": -0.22,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest Tax 2026-04",
+        "source": "XTB",
+        "id": "1248094142"
+      },
+      {
+        "date": "2026-05-04",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.28,
+        "amount_pln": 1.01,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest 2026-04",
+        "source": "XTB",
+        "id": "1248108403"
+      },
+      {
+        "date": "2026-05-25",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -3.54,
+        "amount_pln": -12.88,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:I2B|BA:3288829|IA:52581095|BR:PLPL|CID:5a923323-dcc1-43cd-ac16-420758e34eae",
+        "source": "XTB",
+        "id": "1278116945"
+      },
+      {
+        "date": "2026-06-02",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2000.0,
+        "amount_pln": 2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=5378a338-f27d-4d99-a0f1-1a234fa8b7ea, Adyen BLIK, id=33472324",
+        "source": "XTB",
+        "id": "1289716129"
+      },
+      {
+        "date": "2026-06-03",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -2000.02,
+        "amount_pln": -2000.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "eWallet OT|DIR:I2B|BA:3288825|IA:51329629|BR:PLPL|CID:479330d4-9cf2-430a-9110-5fb38b3cab37",
+        "source": "XTB",
+        "id": "1294099416"
+      },
+      {
+        "date": "2026-06-03",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 546.96,
+        "amount_pln": 1992.9,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:B2I|BA:3288829|IA:52581095|BR:PLPL|CID:bd02ab92-3f51-44ee-95c1-d16818526d4a",
+        "source": "XTB",
+        "id": "1295207185"
+      },
+      {
+        "date": "2026-06-10",
+        "type": "dividend",
+        "ticker": "LLY",
+        "amount": 0.67,
+        "amount_pln": 2.46,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "LLY.US USD 1.7300/ SHR",
+        "source": "XTB",
+        "id": "1304274431"
+      },
+      {
+        "date": "2026-06-10",
+        "type": "withholding_tax",
+        "ticker": "LLY",
+        "amount": -0.1,
+        "amount_pln": -0.37,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "LLY.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1304274432"
+      },
+      {
+        "date": "2026-06-10",
+        "type": "dividend",
+        "ticker": "LLY",
+        "amount": 0.63,
+        "amount_pln": 2.31,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "LLY.US USD 1.7300/ SHR",
+        "source": "XTB",
+        "id": "1304274785"
+      },
+      {
+        "date": "2026-06-10",
+        "type": "withholding_tax",
+        "ticker": "LLY",
+        "amount": -0.09,
+        "amount_pln": -0.33,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "LLY.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1304274786"
+      },
+      {
+        "date": "2026-06-10",
+        "type": "dividend",
+        "ticker": "LLY",
+        "amount": 0.49,
+        "amount_pln": 1.8,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "LLY.US USD 1.7300/ SHR",
+        "source": "XTB",
+        "id": "1304280408"
+      },
+      {
+        "date": "2026-06-10",
+        "type": "withholding_tax",
+        "ticker": "LLY",
+        "amount": -0.07,
+        "amount_pln": -0.26,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "LLY.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1304280409"
+      },
+      {
+        "date": "2026-06-11",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1000.0,
+        "amount_pln": 1000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "PayU deposit, PayU provider transaction id=abff0682-c8f5-414e-95b9-aea8b5baf6b7, PayU, id=34007626",
+        "source": "XTB",
+        "id": "1307884708"
+      },
+      {
+        "date": "2026-06-11",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -1000.0,
+        "amount_pln": -1000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "eWallet OT|DIR:I2B|BA:3288825|IA:51329629|BR:PLPL|CID:6e9f5357-56e2-4c0a-a6e8-717be4ed54ef",
+        "source": "XTB",
+        "id": "1307885330"
+      },
+      {
+        "date": "2026-06-11",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 268.62,
+        "amount_pln": 989.7,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:B2I|BA:3288829|IA:52581095|BR:PLPL|CID:f9855275-1076-4cc5-816d-2820c3406f60",
+        "source": "XTB",
+        "id": "1307886959"
+      },
+      {
+        "date": "2026-06-13",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -2.12,
+        "amount_pln": -7.78,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:I2B|BA:3288829|IA:52581095|BR:PLPL|CID:32bf257d-d506-47f8-8fc5-84447a02f776",
+        "source": "XTB",
+        "id": "1310475553"
+      },
+      {
+        "date": "2026-06-15",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 3.97,
+        "amount_pln": 3.97,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD 0.2200/ SHR",
+        "source": "XTB",
+        "id": "1312356790"
+      },
+      {
+        "date": "2026-06-15",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.6,
+        "amount_pln": -0.6,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1312356791"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.25,
+        "amount_pln": 0.92,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2200/ SHR",
+        "source": "XTB",
+        "id": "1314434573"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.04,
+        "amount_pln": -0.15,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1314434574"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.28,
+        "amount_pln": 1.03,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2200/ SHR",
+        "source": "XTB",
+        "id": "1314434575"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.04,
+        "amount_pln": -0.15,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1314434576"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2200/ SHR",
+        "source": "XTB",
+        "id": "1314434577"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.16,
+        "amount_pln": 0.59,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2200/ SHR",
+        "source": "XTB",
+        "id": "1314434578"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.02,
+        "amount_pln": -0.07,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1314434579"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.22,
+        "amount_pln": 0.81,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2200/ SHR",
+        "source": "XTB",
+        "id": "1314434580"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.03,
+        "amount_pln": -0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1314434581"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.44,
+        "amount_pln": 1.61,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2200/ SHR",
+        "source": "XTB",
+        "id": "1314434582"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.07,
+        "amount_pln": -0.26,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1314434583"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2200/ SHR",
+        "source": "XTB",
+        "id": "1314434584"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.21,
+        "amount_pln": 0.77,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2200/ SHR",
+        "source": "XTB",
+        "id": "1314434585"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.03,
+        "amount_pln": -0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1314434586"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 0.65,
+        "amount_pln": 2.38,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.2200/ SHR",
+        "source": "XTB",
+        "id": "1314434587"
+      },
+      {
+        "date": "2026-06-16",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.1,
+        "amount_pln": -0.37,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1314434588"
+      },
+      {
+        "date": "2026-06-22",
+        "type": "dividend",
+        "ticker": "SM",
+        "amount": 3.44,
+        "amount_pln": 12.76,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "SM.US USD 0.2200/ SHR",
+        "source": "XTB",
+        "id": "1321285496"
+      },
+      {
+        "date": "2026-06-22",
+        "type": "withholding_tax",
+        "ticker": "SM",
+        "amount": -0.52,
+        "amount_pln": -1.93,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "SM.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1321285497"
+      },
+      {
+        "date": "2026-06-26",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.51,
+        "amount_pln": 1.92,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.2500/ SHR",
+        "source": "XTB",
+        "id": "1329888803"
+      },
+      {
+        "date": "2026-06-26",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.08,
+        "amount_pln": -0.3,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1329888804"
+      },
+      {
+        "date": "2026-06-26",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.17,
+        "amount_pln": 0.64,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.2500/ SHR",
+        "source": "XTB",
+        "id": "1329888805"
+      },
+      {
+        "date": "2026-06-26",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.03,
+        "amount_pln": -0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1329888806"
+      },
+      {
+        "date": "2026-06-26",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.03,
+        "amount_pln": 0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.2500/ SHR",
+        "source": "XTB",
+        "id": "1329888807"
+      },
+      {
+        "date": "2026-06-26",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 1.56,
+        "amount_pln": 5.88,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.2500/ SHR",
+        "source": "XTB",
+        "id": "1329888808"
+      },
+      {
+        "date": "2026-06-26",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.23,
+        "amount_pln": -0.87,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1329888809"
+      },
+      {
+        "date": "2026-06-26",
+        "type": "dividend",
+        "ticker": "NVDA",
+        "amount": 0.22,
+        "amount_pln": 0.83,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD 0.2500/ SHR",
+        "source": "XTB",
+        "id": "1329888810"
+      },
+      {
+        "date": "2026-06-26",
+        "type": "withholding_tax",
+        "ticker": "NVDA",
+        "amount": -0.03,
+        "amount_pln": -0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "NVDA.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1329888811"
+      },
+      {
+        "date": "2026-06-29",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 2003.37,
+        "amount_pln": 2003.37,
+        "currency": "PLN",
+        "subaccount": "IKE",
+        "comment": "Transfer in operation on account with id 52476394",
+        "source": "XTB",
+        "id": "1333189454"
+      },
+      {
+        "date": "2026-06-29",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2000.0,
+        "amount_pln": 2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=556e070d-fbf6-4587-9a44-dea8d8ac0fb6, Adyen BLIK, id=34691509",
+        "source": "XTB",
+        "id": "1333253931"
+      },
+      {
+        "date": "2026-06-29",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -2003.37,
+        "amount_pln": -2003.37,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Transfer out operation on account with id 51329629",
+        "source": "XTB",
+        "id": "1333255032"
+      },
+      {
+        "date": "2026-06-30",
+        "type": "dividend",
+        "ticker": "AVGO",
+        "amount": 0.47,
+        "amount_pln": 1.76,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "AVGO.US USD 0.65/ SHR",
+        "source": "XTB",
+        "id": "1336224941"
+      },
+      {
+        "date": "2026-06-30",
+        "type": "withholding_tax",
+        "ticker": "AVGO",
+        "amount": -0.07,
+        "amount_pln": -0.26,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "AVGO.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1336224942"
+      },
+      {
+        "date": "2026-07-02",
+        "type": "dividend",
+        "ticker": "AVGO",
+        "amount": 0.47,
+        "amount_pln": 1.77,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "AVGO.US USD 0.6500/ SHR",
+        "source": "XTB",
+        "id": "1339646014"
+      },
+      {
+        "date": "2026-07-02",
+        "type": "withholding_tax",
+        "ticker": "AVGO",
+        "amount": -0.07,
+        "amount_pln": -0.26,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "AVGO.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1339646015"
+      },
+      {
+        "date": "2026-07-03",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1500.0,
+        "amount_pln": 1500.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=373eb2e0-ebde-4b0a-b073-0cece0dfc421, Adyen BLIK, id=34915129",
+        "source": "XTB",
+        "id": "1341483272"
+      },
+      {
+        "date": "2026-07-06",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.08,
+        "amount_pln": 0.08,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest 2026-06",
+        "source": "XTB",
+        "id": "1344339488"
+      },
+      {
+        "date": "2026-07-06",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.02,
+        "amount_pln": -0.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest Tax 2026-06",
+        "source": "XTB",
+        "id": "1344392470"
+      },
+      {
+        "date": "2026-07-06",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.01,
+        "amount_pln": -0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest Tax 2026-06",
+        "source": "XTB",
+        "id": "1344815353"
+      },
+      {
+        "date": "2026-07-06",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.01,
+        "amount_pln": 0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest 2026-06",
+        "source": "XTB",
+        "id": "1344826390"
+      },
+      {
+        "date": "2026-07-06",
+        "type": "dividend",
+        "ticker": "AVGO",
+        "amount": -0.47,
+        "amount_pln": -1.76,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "corr AVGO.US USD 0.6500/ SHR from 2026-07-02",
+        "source": "XTB",
+        "id": "1345239494"
+      },
+      {
+        "date": "2026-07-06",
+        "type": "withholding_tax",
+        "ticker": "AVGO",
+        "amount": 0.07,
+        "amount_pln": 0.26,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "corr AVGO.US USD WHT 15% from 2026-07-02",
+        "source": "XTB",
+        "id": "1345239496"
+      },
+      {
+        "date": "2026-07-08",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -11.02,
+        "amount_pln": -41.55,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:I2B|BA:3288829|IA:52581095|BR:PLPL|CID:444538ed-4463-4a05-9d5a-426916f0baf0",
+        "source": "XTB",
+        "id": "1348744787"
+      },
+      {
+        "date": "2026-07-08",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -1500.06,
+        "amount_pln": -1500.06,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "eWallet OT|DIR:I2B|BA:3288825|IA:51329629|BR:PLPL|CID:566d3851-70c5-4b19-b356-14cf7e11c5b0",
+        "source": "XTB",
+        "id": "1348943494"
+      },
+      {
+        "date": "2026-07-08",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1500.08,
+        "amount_pln": 1500.08,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "eWallet OT|DIR:B2I|BA:3288825|IA:51329629|BR:PLPL|CID:83c07004-2e2e-4019-8564-8b8fd3309d11",
+        "source": "XTB",
+        "id": "1349163735"
+      },
+      {
+        "date": "2026-07-10",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -1500.08,
+        "amount_pln": -1500.08,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "eWallet OT|DIR:I2B|BA:3288825|IA:51329629|BR:PLPL|CID:64d5a014-0b15-4eb2-bdfc-100a76aa07ad",
+        "source": "XTB",
+        "id": "1352109901"
+      },
+      {
+        "date": "2026-07-10",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1500.0,
+        "amount_pln": 1500.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "eWallet OT|DIR:B2I|BA:3288825|IA:51329629|BR:PLPL|CID:a3ea12e2-9ff5-4479-8b27-8e951e59db59",
+        "source": "XTB",
+        "id": "1353411605"
+      },
+      {
+        "date": "2026-07-13",
+        "type": "dividend",
+        "ticker": "PWR",
+        "amount": 0.06,
+        "amount_pln": 0.23,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "PWR.US USD 0.1100/ SHR",
+        "source": "XTB",
+        "id": "1354390650"
+      },
+      {
+        "date": "2026-07-13",
+        "type": "withholding_tax",
+        "ticker": "PWR",
+        "amount": -0.01,
+        "amount_pln": -0.04,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "PWR.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1354390651"
+      },
+      {
+        "date": "2026-07-13",
+        "type": "dividend",
+        "ticker": "PWR",
+        "amount": 0.16,
+        "amount_pln": 0.61,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "PWR.US USD 0.1100/ SHR",
+        "source": "XTB",
+        "id": "1354390848"
+      },
+      {
+        "date": "2026-07-13",
+        "type": "withholding_tax",
+        "ticker": "PWR",
+        "amount": -0.02,
+        "amount_pln": -0.08,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "PWR.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1354390849"
+      },
+      {
+        "date": "2026-07-15",
+        "type": "withdrawal",
+        "ticker": null,
+        "amount": -0.19,
+        "amount_pln": -0.72,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "eWallet OT|DIR:I2B|BA:3288829|IA:52581095|BR:PLPL|CID:0aca7913-2333-4bf1-8eef-1136e00487f9",
+        "source": "XTB",
+        "id": "1357112023"
+      },
+      {
+        "date": "2026-07-15",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 0.08,
+        "amount_pln": 0.08,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "eWallet OT|DIR:B2I|BA:3288825|IA:51329629|BR:PLPL|CID:a870ae3b-a006-4c3b-936b-9db1a398a367",
+        "source": "XTB",
+        "id": "1357288996"
+      },
+      {
+        "date": "2026-07-16",
+        "type": "fee",
+        "ticker": "PANW",
+        "amount": -0.03,
+        "amount_pln": -0.11,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Sec Fee adj PANW.US 20260715",
+        "source": "XTB",
+        "id": "1360171918"
+      },
+      {
+        "date": "2026-08-04",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.31,
+        "amount_pln": -0.31,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest Tax 2026-07",
+        "source": "XTB",
+        "id": "1384481989"
+      },
+      {
+        "date": "2026-08-04",
+        "type": "interest",
+        "ticker": null,
+        "amount": 1.61,
+        "amount_pln": 1.61,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest 2026-07",
+        "source": "XTB",
+        "id": "1384483756"
+      },
+      {
+        "date": "2026-08-04",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.67,
+        "amount_pln": 2.51,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest 2026-07",
+        "source": "XTB",
+        "id": "1384748524"
+      },
+      {
+        "date": "2026-08-04",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.13,
+        "amount_pln": -0.49,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest Tax 2026-07",
+        "source": "XTB",
+        "id": "1384836009"
+      },
+      {
+        "date": "2026-08-04",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.02,
+        "amount_pln": 0.02,
+        "currency": "PLN",
+        "subaccount": "IKE",
+        "comment": "Free-funds Interest 2026-07",
+        "source": "XTB",
+        "id": "1384848217"
+      },
+      {
+        "date": "2026-08-13",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 400.29,
+        "amount_pln": 1494.4,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.266619",
+        "source": "XTB",
+        "id": "1397662859"
+      },
+      {
+        "date": "2026-08-13",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -1501.38,
+        "amount_pln": -1501.38,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.266619",
+        "source": "XTB",
+        "id": "1397809268"
+      },
+      {
+        "date": "2026-09-01",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.67,
+        "amount_pln": 0.67,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest 2026-08",
+        "source": "XTB",
+        "id": "1420126298"
+      },
+      {
+        "date": "2026-09-01",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.13,
+        "amount_pln": -0.13,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Free-funds Interest Tax 2026-08",
+        "source": "XTB",
+        "id": "1420195915"
+      },
+      {
+        "date": "2026-09-01",
+        "type": "interest_tax",
+        "ticker": null,
+        "amount": -0.02,
+        "amount_pln": -0.07,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest Tax 2026-08",
+        "source": "XTB",
+        "id": "1420721799"
+      },
+      {
+        "date": "2026-09-01",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.1,
+        "amount_pln": 0.37,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Free-funds Interest 2026-08",
+        "source": "XTB",
+        "id": "1420790570"
+      },
+      {
+        "date": "2026-09-01",
+        "type": "interest",
+        "ticker": null,
+        "amount": 0.02,
+        "amount_pln": 0.02,
+        "currency": "PLN",
+        "subaccount": "IKE",
+        "comment": "Free-funds Interest 2026-08",
+        "source": "XTB",
+        "id": "1420797281"
+      },
+      {
+        "date": "2026-09-10",
+        "type": "dividend",
+        "ticker": "SPGI",
+        "amount": 4.58,
+        "amount_pln": 4.58,
+        "currency": "PLN",
+        "subaccount": "IKE",
+        "comment": "SPGI.US USD 0.97/ SHR",
+        "source": "XTB",
+        "id": "1432911516"
+      },
+      {
+        "date": "2026-09-10",
+        "type": "withholding_tax",
+        "ticker": "SPGI",
+        "amount": -0.69,
+        "amount_pln": -0.69,
+        "currency": "PLN",
+        "subaccount": "IKE",
+        "comment": "SPGI.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1432911517"
+      },
+      {
+        "date": "2026-09-10",
+        "type": "dividend",
+        "ticker": "MBGL",
+        "amount": 0.28,
+        "amount_pln": 0.28,
+        "currency": "PLN",
+        "subaccount": "IKE",
+        "comment": "MBGL.US USD 0.06/ SHR",
+        "source": "XTB",
+        "id": "1432912118"
+      },
+      {
+        "date": "2026-09-10",
+        "type": "withholding_tax",
+        "ticker": "MBGL",
+        "amount": -0.04,
+        "amount_pln": -0.04,
+        "currency": "PLN",
+        "subaccount": "IKE",
+        "comment": "MBGL.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1432912119"
+      },
+      {
+        "date": "2026-09-10",
+        "type": "dividend",
+        "ticker": "LLY",
+        "amount": 1.79,
+        "amount_pln": 6.64,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "LLY.US USD 1.73/ SHR",
+        "source": "XTB",
+        "id": "1433456610"
+      },
+      {
+        "date": "2026-09-10",
+        "type": "withholding_tax",
+        "ticker": "LLY",
+        "amount": -0.27,
+        "amount_pln": -1.0,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "LLY.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1433456611"
+      },
+      {
+        "date": "2026-09-14",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 2.24,
+        "amount_pln": 8.35,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD 0.22/ SHR",
+        "source": "XTB",
+        "id": "1437478086"
+      },
+      {
+        "date": "2026-09-14",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.34,
+        "amount_pln": -1.27,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1437478087"
+      },
+      {
+        "date": "2026-09-14",
+        "type": "dividend",
+        "ticker": "GOOGL",
+        "amount": 4.09,
+        "amount_pln": 4.09,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD 0.22/ SHR",
+        "source": "XTB",
+        "id": "1437514381"
+      },
+      {
+        "date": "2026-09-14",
+        "type": "withholding_tax",
+        "ticker": "GOOGL",
+        "amount": -0.61,
+        "amount_pln": -0.61,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "GOOGC.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1437514382"
+      },
+      {
+        "date": "2026-09-17",
+        "type": "dividend",
+        "ticker": "GM",
+        "amount": 0.91,
+        "amount_pln": 3.46,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GM.US USD 0.18/ SHR",
+        "source": "XTB",
+        "id": "1442568940"
+      },
+      {
+        "date": "2026-09-17",
+        "type": "withholding_tax",
+        "ticker": "GM",
+        "amount": -0.14,
+        "amount_pln": -0.53,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "GM.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1442568941"
+      },
+      {
+        "date": "2026-09-23",
+        "type": "dividend",
+        "ticker": "CI",
+        "amount": 2.98,
+        "amount_pln": 11.32,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "CI.US USD 1.56/ SHR",
+        "source": "XTB",
+        "id": "1449676964"
+      },
+      {
+        "date": "2026-09-23",
+        "type": "withholding_tax",
+        "ticker": "CI",
+        "amount": -0.45,
+        "amount_pln": -1.71,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "CI.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1449676965"
+      },
+      {
+        "date": "2026-09-25",
+        "type": "dividend",
+        "ticker": "CME",
+        "amount": 5.3,
+        "amount_pln": 20.39,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "CME.US USD 1.3/ SHR",
+        "source": "XTB",
+        "id": "1452849045"
+      },
+      {
+        "date": "2026-09-25",
+        "type": "withholding_tax",
+        "ticker": "CME",
+        "amount": -0.8,
+        "amount_pln": -3.08,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "CME.US USD WHT 15%",
+        "source": "XTB",
+        "id": "1452849046"
+      },
+      {
+        "date": "2026-09-25",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 2000.0,
+        "amount_pln": 2000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=c3456c4a-8410-48ba-9dfd-084c2f88d4dd, Adyen BLIK, id=38421759",
+        "source": "XTB",
+        "id": "1453378704"
+      },
+      {
+        "date": "2026-09-25",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1000.0,
+        "amount_pln": 1000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=8be070e2-7f05-4189-be28-dd6eccec22ae, Adyen BLIK, id=38422428",
+        "source": "XTB",
+        "id": "1453383966"
+      },
+      {
+        "date": "2026-09-25",
+        "type": "deposit",
+        "ticker": null,
+        "amount": 1000.0,
+        "amount_pln": 1000.0,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Adyen BLIK deposit, Adyen BLIK provider transaction id=734dadb0-7036-43ab-b507-8b01d396fbda, Adyen BLIK, id=38422433",
+        "source": "XTB",
+        "id": "1453384148"
+      },
+      {
+        "date": "2026-09-25",
+        "type": "transfer",
+        "ticker": null,
+        "amount": 1037.6,
+        "amount_pln": 3991.34,
+        "currency": "USD",
+        "subaccount": "USD",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.259141",
+        "source": "XTB",
+        "id": "1453477901"
+      },
+      {
+        "date": "2026-09-25",
+        "type": "transfer",
+        "ticker": null,
+        "amount": -4004.02,
+        "amount_pln": -4004.02,
+        "currency": "PLN",
+        "subaccount": "PLN",
+        "comment": "Currency conversion, PLN to USD from TA: 51329629 to: 52581095, Exchange rate:0.259141",
+        "source": "XTB",
+        "id": "1453554982"
+      }
+    ]
+  },
+  "total_return": {
+    "pln": 15452.87,
+    "pct": 34.19,
+    "xirr": 0.158272,
+    "twr": -0.185846,
+    "unrealized": 11934.36,
+    "realized": 3393.25,
+    "dividends": 125.26,
+    "cost_basis": 41049.85,
+    "invested": 45191.81,
+    "market_value_pln": 52984.21
+  },
+  "per_ticker": [
+    {
+      "ticker": "VWCE.DE",
+      "shares": 20.0,
+      "avg_price": 105.0,
+      "current_price": 168.96,
+      "market_value_pln": 14979.32,
+      "cost_basis_pln": 9308.88,
+      "unrealized_pln": 5670.44,
+      "realized_pln": -88.56,
+      "dividends_pln": 0.0,
+      "total_pln": 5581.88,
+      "subaccounts": [
+        "PLN"
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 3402.65,
+      "dividends_pln": 0.0,
+      "total_pln": 3402.65,
+      "subaccounts": []
+    },
+    {
+      "ticker": "AAPL",
+      "shares": 5.0,
+      "avg_price": 180.0,
+      "current_price": 345.87,
+      "market_value_pln": 7091.89,
+      "cost_basis_pln": 3690.81,
+      "unrealized_pln": 3401.08,
+      "realized_pln": 0.0,
+      "dividends_pln": 0.0,
+      "total_pln": 3401.08,
+      "subaccounts": [
+        "PLN"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 1408.79,
+      "dividends_pln": 49.89,
+      "total_pln": 1458.68,
+      "subaccounts": []
+    },
+    {
+      "ticker": "NVDA",
+      "shares": 10.0,
+      "avg_price": 120.0,
+      "current_price": 138.81,
+      "market_value_pln": 5692.46,
+      "cost_basis_pln": 4921.08,
+      "unrealized_pln": 771.38,
+      "realized_pln": 588.13,
+      "dividends_pln": 9.27,
+      "total_pln": 1368.78,
+      "subaccounts": [
+        "IKE"
+      ]
+    },
+    {
+      "ticker": "PKO",
+      "shares": 100.0,
+      "avg_price": 45.0,
+      "current_price": 48.0,
+      "market_value_pln": 19684.32,
+      "cost_basis_pln": 18454.05,
+      "unrealized_pln": 1230.27,
+      "realized_pln": 0.0,
+      "dividends_pln": 0.0,
+      "total_pln": 1230.27,
+      "subaccounts": [
+        "PLN"
+      ]
+    },
+    {
+      "ticker": "TSLA.DE",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -818.16,
+      "dividends_pln": 0.0,
+      "total_pln": -818.16,
+      "subaccounts": []
+    },
+    {
+      "ticker": "OKLO",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -295.84,
+      "dividends_pln": 0.0,
+      "total_pln": -295.84,
+      "subaccounts": []
+    },
+    {
+      "ticker": "SM",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -227.32,
+      "dividends_pln": 10.83,
+      "total_pln": -216.49,
+      "subaccounts": []
+    },
+    {
+      "ticker": "RCKT",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 206.6,
+      "dividends_pln": 0.0,
+      "total_pln": 206.6,
+      "subaccounts": []
+    },
+    {
+      "ticker": "MSFT",
+      "shares": 3.0,
+      "avg_price": 380.0,
+      "current_price": 450.0,
+      "market_value_pln": 5536.22,
+      "cost_basis_pln": 4675.03,
+      "unrealized_pln": 861.19,
+      "realized_pln": -707.89,
+      "dividends_pln": 5.06,
+      "total_pln": 158.36,
+      "subaccounts": [
+        "USD"
+      ]
+    },
+    {
+      "ticker": "AAKI.DE",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 154.47,
+      "dividends_pln": 0.0,
+      "total_pln": 154.47,
+      "subaccounts": []
+    },
+    {
+      "ticker": "META",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -140.75,
+      "dividends_pln": 1.01,
+      "total_pln": -139.74,
+      "subaccounts": []
+    },
+    {
+      "ticker": "VRT",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -122.44,
+      "dividends_pln": 0.0,
+      "total_pln": -122.44,
+      "subaccounts": []
+    },
+    {
+      "ticker": "REPL",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -116.2,
+      "dividends_pln": 0.0,
+      "total_pln": -116.2,
+      "subaccounts": []
+    },
+    {
+      "ticker": "ASML",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 111.47,
+      "dividends_pln": 0.0,
+      "total_pln": 111.47,
+      "subaccounts": []
+    },
+    {
+      "ticker": "AEP",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -107.54,
+      "dividends_pln": 0.0,
+      "total_pln": -107.54,
+      "subaccounts": []
+    },
+    {
+      "ticker": "AVGO",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 95.28,
+      "dividends_pln": 2.56,
+      "total_pln": 97.84,
+      "subaccounts": []
+    },
+    {
+      "ticker": "EXEL",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 55.32,
+      "dividends_pln": 0.0,
+      "total_pln": 55.32,
+      "subaccounts": []
+    },
+    {
+      "ticker": "ISRG",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -41.29,
+      "dividends_pln": 0.0,
+      "total_pln": -41.29,
+      "subaccounts": []
+    },
+    {
+      "ticker": "CME",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 0.0,
+      "dividends_pln": 17.31,
+      "total_pln": 17.31,
+      "subaccounts": []
+    },
+    {
+      "ticker": "AMZN",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 16.17,
+      "dividends_pln": 0.0,
+      "total_pln": 16.17,
+      "subaccounts": []
+    },
+    {
+      "ticker": "KURA",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 15.17,
+      "dividends_pln": 0.0,
+      "total_pln": 15.17,
+      "subaccounts": []
+    },
+    {
+      "ticker": "DNLI",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -11.75,
+      "dividends_pln": 0.0,
+      "total_pln": -11.75,
+      "subaccounts": []
+    },
+    {
+      "ticker": "TVTX",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 11.75,
+      "dividends_pln": 0.0,
+      "total_pln": 11.75,
+      "subaccounts": []
+    },
+    {
+      "ticker": "LLY",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 0.0,
+      "dividends_pln": 11.26,
+      "total_pln": 11.26,
+      "subaccounts": []
+    },
+    {
+      "ticker": "CI",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 0.0,
+      "dividends_pln": 9.61,
+      "total_pln": 9.61,
+      "subaccounts": []
+    },
+    {
+      "ticker": "P500.DE",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -7.63,
+      "dividends_pln": 0.0,
+      "total_pln": -7.63,
+      "subaccounts": []
+    },
+    {
+      "ticker": "ETN",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 6.19,
+      "dividends_pln": 0.0,
+      "total_pln": 6.19,
+      "subaccounts": []
+    },
+    {
+      "ticker": "GLBE",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 6.02,
+      "dividends_pln": 0.0,
+      "total_pln": 6.02,
+      "subaccounts": []
+    },
+    {
+      "ticker": "CORT",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 5.7,
+      "dividends_pln": 0.0,
+      "total_pln": 5.7,
+      "subaccounts": []
+    },
+    {
+      "ticker": "IQQH.DE",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -4.67,
+      "dividends_pln": 0.0,
+      "total_pln": -4.67,
+      "subaccounts": []
+    },
+    {
+      "ticker": "SPGI",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 0.0,
+      "dividends_pln": 3.89,
+      "total_pln": 3.89,
+      "subaccounts": []
+    },
+    {
+      "ticker": "GM",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 0.0,
+      "dividends_pln": 2.93,
+      "total_pln": 2.93,
+      "subaccounts": []
+    },
+    {
+      "ticker": "PWR",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 0.0,
+      "dividends_pln": 1.41,
+      "total_pln": 1.41,
+      "subaccounts": []
+    },
+    {
+      "ticker": "MSTR",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 1.06,
+      "dividends_pln": 0.0,
+      "total_pln": 1.06,
+      "subaccounts": []
+    },
+    {
+      "ticker": "2B76.DE",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -0.63,
+      "dividends_pln": 0.0,
+      "total_pln": -0.63,
+      "subaccounts": []
+    },
+    {
+      "ticker": "AMD.DE",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -0.51,
+      "dividends_pln": 0.0,
+      "total_pln": -0.51,
+      "subaccounts": []
+    },
+    {
+      "ticker": "18MK.DE",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": -0.5,
+      "dividends_pln": 0.0,
+      "total_pln": -0.5,
+      "subaccounts": []
+    },
+    {
+      "ticker": "MBGL",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 0.0,
+      "dividends_pln": 0.24,
+      "total_pln": 0.24,
+      "subaccounts": []
+    },
+    {
+      "ticker": "VVSM.DE",
+      "shares": 0.0,
+      "avg_price": null,
+      "current_price": null,
+      "market_value_pln": 0.0,
+      "cost_basis_pln": 0.0,
+      "unrealized_pln": 0.0,
+      "realized_pln": 0.17,
+      "dividends_pln": 0.0,
+      "total_pln": 0.17,
+      "subaccounts": []
+    }
+  ],
+  "benchmark": {
+    "spy": 0.209797,
+    "vwce": 0.216765,
+    "qqq": 0.252963,
+    "spx": 0.208018,
+    "spy_pln": 0.228672
+  },
+  "attribution": {
+    "tech": 0.109051,
+    "non_tech": 0.150739,
+    "currency": 0.010438,
+    "selection": -0.414518,
+    "tech_pln": 4928.22,
+    "non_tech_pln": 6812.15,
+    "currency_pln": 471.71
+  },
+  "risk": {
+    "max_dd": -0.429884,
+    "vol": 0.054402,
+    "sharpe": -1.3444,
+    "n": 24
+  },
+  "concentration": {
+    "hhi": 0.2583,
+    "top5_pct": 100.0,
+    "top10_pct": 100.0,
+    "n": 5,
+    "weights": {
+      "PKO": 37.15,
+      "VWCE.DE": 28.27,
+      "AAPL": 13.38,
+      "NVDA": 10.74,
+      "MSFT": 10.45
+    }
+  },
+  "rolling": {
+    "1M": 0.023856,
+    "3M": 0.036581,
+    "6M": -0.052032,
+    "YTD": -0.220002,
+    "1Y": -0.231295,
+    "3Y": -0.065187,
+    "ALL": -0.065187
+  },
+  "open_check": [
+    {
+      "subaccount": "IKE",
+      "ticker": "MBGL",
+      "statement_shares": 1.2797,
+      "holdings_shares": 0.0,
+      "delta": 1.2797,
+      "ok": false
+    },
+    {
+      "subaccount": "IKE",
+      "ticker": "NVDA",
+      "statement_shares": 0.0,
+      "holdings_shares": 10.0,
+      "delta": -10.0,
+      "ok": false
+    },
+    {
+      "subaccount": "IKE",
+      "ticker": "SPGI",
+      "statement_shares": 1.2797,
+      "holdings_shares": 0.0,
+      "delta": 1.2797,
+      "ok": false
+    },
+    {
+      "subaccount": "PLN",
+      "ticker": "AAPL",
+      "statement_shares": 0.0,
+      "holdings_shares": 5.0,
+      "delta": -5.0,
+      "ok": false
+    },
+    {
+      "subaccount": "PLN",
+      "ticker": "GOOGL",
+      "statement_shares": 4.9645,
+      "holdings_shares": 0.0,
+      "delta": 4.9645,
+      "ok": false
+    },
+    {
+      "subaccount": "PLN",
+      "ticker": "PKO",
+      "statement_shares": 0.0,
+      "holdings_shares": 100.0,
+      "delta": -100.0,
+      "ok": false
+    },
+    {
+      "subaccount": "PLN",
+      "ticker": "VWCE.DE",
+      "statement_shares": 0.0,
+      "holdings_shares": 20.0,
+      "delta": -20.0,
+      "ok": false
+    },
+    {
+      "subaccount": "USD",
+      "ticker": "ANET",
+      "statement_shares": 3.2306,
+      "holdings_shares": 0.0,
+      "delta": 3.2306,
+      "ok": false
+    },
+    {
+      "subaccount": "USD",
+      "ticker": "AXP",
+      "statement_shares": 0.9479,
+      "holdings_shares": 0.0,
+      "delta": 0.9479,
+      "ok": false
+    },
+    {
+      "subaccount": "USD",
+      "ticker": "CI",
+      "statement_shares": 5.819,
+      "holdings_shares": 0.0,
+      "delta": 5.819,
+      "ok": false
+    },
+    {
+      "subaccount": "USD",
+      "ticker": "CME",
+      "statement_shares": 4.0794,
+      "holdings_shares": 0.0,
+      "delta": 4.0794,
+      "ok": false
+    },
+    {
+      "subaccount": "USD",
+      "ticker": "GM",
+      "statement_shares": 5.0687,
+      "holdings_shares": 0.0,
+      "delta": 5.0687,
+      "ok": false
+    },
+    {
+      "subaccount": "USD",
+      "ticker": "GOOGL",
+      "statement_shares": 10.1662,
+      "holdings_shares": 0.0,
+      "delta": 10.1662,
+      "ok": false
+    },
+    {
+      "subaccount": "USD",
+      "ticker": "LLY",
+      "statement_shares": 1.0346,
+      "holdings_shares": 0.0,
+      "delta": 1.0346,
+      "ok": false
+    },
+    {
+      "subaccount": "USD",
+      "ticker": "MSFT",
+      "statement_shares": 0.0,
+      "holdings_shares": 3.0,
+      "delta": -3.0,
+      "ok": false
+    },
+    {
+      "subaccount": "USD",
+      "ticker": "NVDA",
+      "statement_shares": 9.9495,
+      "holdings_shares": 0.0,
+      "delta": 9.9495,
+      "ok": false
+    },
+    {
+      "subaccount": "USD",
+      "ticker": "PANW",
+      "statement_shares": 3.5556,
+      "holdings_shares": 0.0,
+      "delta": 3.5556,
+      "ok": false
+    },
+    {
+      "subaccount": "USD",
+      "ticker": "PWR",
+      "statement_shares": 1.9956,
+      "holdings_shares": 0.0,
+      "delta": 1.9956,
+      "ok": false
+    },
+    {
+      "subaccount": "USD",
+      "ticker": "SNPS",
+      "statement_shares": 1.5642,
+      "holdings_shares": 0.0,
+      "delta": 1.5642,
+      "ok": false
+    }
+  ],
+  "files": [
+    "EUR_52581097_2021-07-02_2026-08-02.xlsx",
+    "IKE_52476394_2021-08-25_2026-09-25.xlsx",
+    "PLN_51329629_2021-08-25_2026-09-25.xlsx",
+    "USD_52581095_2021-08-25_2026-09-25.xlsx"
+  ],
+  "parsed_at": "2026-12-05T11:03:21Z",
+  "prices_missing": [],
+  "prices_complete": true,
+  "success": true
+}

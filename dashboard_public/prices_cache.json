@@ -1,0 +1,36 @@
+{
+  "prices": {
+    "AAPL": {
+      "price": 345.87,
+      "source": "Finnhub Live",
+      "at": "2026-12-05T11:11:55Z"
+    },
+    "MSFT": {
+      "price": 450.0,
+      "source": "Finnhub Live",
+      "at": "2026-12-05T11:11:55Z"
+    },
+    "NVDA": {
+      "price": 138.81,
+      "source": "Finnhub Live",
+      "at": "2026-12-05T11:11:55Z"
+    },
+    "SPY": {
+      "price": 728.08,
+      "source": "Finnhub Live",
+      "at": "2026-12-05T11:11:52Z"
+    },
+    "QQQ": {
+      "price": 654.41,
+      "source": "Finnhub Live",
+      "at": "2026-12-05T11:11:52Z"
+    },
+    "VWCE.DE": {
+      "price": 168.96,
+      "source": "Yahoo Multi-Quote",
+      "at": "2026-12-05T11:11:59Z"
+    }
+  },
+  "fetched_at": "2026-12-05T11:11:59Z",
+  "fetched_at_epoch": 1796469119.1953056
+}

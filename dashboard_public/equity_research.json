@@ -1,0 +1,28 @@
+{
+ "watchlist": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "market_cap": 3400.0,
+   "fcf_ttm": 110.0,
+   "fcf_yield": 3.2,
+   "strike_cap": 0.0,
+   "strike_price": 200.0,
+   "upside": 10.0,
+   "verdict": "HOLD",
+   "tax_efficiency": "High"
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft Corp.",
+   "market_cap": 3100.0,
+   "fcf_ttm": 70.0,
+   "fcf_yield": 2.3,
+   "strike_cap": 0.0,
+   "strike_price": 420.0,
+   "upside": 5.0,
+   "verdict": "HOLD",
+   "tax_efficiency": "High"
+  }
+ ]
+}

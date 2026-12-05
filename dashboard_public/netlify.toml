@@ -1,0 +1,22 @@
+[build]
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/prices"
+  to = "/.netlify/functions/prices"
+  status = 200
+
+[[redirects]]
+  from = "/sync"
+  to = "/.netlify/functions/sync"
+  status = 200
+
+[[redirects]]
+  from = "/api/app_state"
+  to = "/.netlify/functions/app_state"
+  status = 200
+
+[[redirects]]
+  from = "/api/holdings"
+  to = "/.netlify/functions/holdings"
+  status = 200

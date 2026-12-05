@@ -1,0 +1,7 @@
+yfinance
+websocket-client
+filelock
+pandas
+openpyxl
+pytest
+python-dotenv
